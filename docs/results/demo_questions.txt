@@ -1,0 +1,102 @@
+=================== A 6 year old has fever, bleeding gums and falling platelets — what to do at PHC?
+Routed to: Fever In Children (0.86)
+Analysis: {'intents': ['treatment'], 'care_level': 'Primary Health Centre', 'populations': ['Child'], 'entities': [('ClinicalFeature', 'fever'), ('ClinicalFeature', 'bleeding'), ('Investigation', 'platelet count')]}
+
+**ICMR STW – Fever In Children**
+_Clinical features — All levels_
+- If fever >72 hours, consider: TLC, DLC, P.S for leukocyte morphology, malarial parasite & platelet count [E1]
+- If fever <72 hours and child not looking sick: No investigations [E4]
+_Treatment — Tertiary / Medical College_
+- Afebrile > 48 hours or fever is showing defervescence [E2]
+- Presenting symptoms (in addition to fever) resolved/resolving [E3]
+_Diagnosis — All levels_
+- Fever + rash [E5]
+- Fever + other symptoms: [E6]
+- Fever duration [E7]
+- Fever + respiratory symptoms: [E8]
+_Treatment — All levels_
+- STE | P1 [E9]
+- STE | P5 [E10]
+
+[mode=extractive  grounded=True  latency={'retrieval': 8.2, 'generation': 0.2}]
+Decision support only, based on ICMR Standard Treatment Workflows; clinical judgement of the treating physician prevails.
+=================== petit mal management
+Routed to: Epilepsy (0.75)
+Analysis: {'intents': ['treatment'], 'care_level': None, 'populations': [], 'entities': []}
+
+**ICMR STW – Epilepsy**
+_Drugs & doses — All levels_
+- Out of Hospital/home : Buccal/Intranasal IMDZ with acute repititive seizures/status (0.3-0.5 mg/kg) [E1]
+_Emergency management — All levels_
+- Sudden drops/ falls, brief jerks [E2]
+- Any other episode lasting for few mins [E3]
+- (usually<5 mins) [E4]
+- With or without urine/ stool incontinence, tongue bite, drooling [E5]
+- PRIMARY HEALTH CENTRE (MEDICAL OFFICER) • Clinical diagnosis of epilepsy: detailed history from an eyewitness • Differentiate between provoked seizures and epilepsy (provoked due to fever, acute CNS insult, antibiotics, and metabolic causes) • Laboratory investigations: CBC, liver function tests, routine biochemistry, hemogram, lipd profile, vit D levels, TFT (whichever feasible) • Initiation of treatment: - Treat the patient if patient has epilepsy (2 or more episodes of unprovoked seizures) - Treat a single seizure if risk of recurrence is high as in patients with focal seizures,mentally retarded, neurological deficits having family history of seizures abnormalEEG, neuroimaging - Anti Epileptic Drug (AED broad spectrum, low dose, start low go slow, except status epilepticus) - Emergency medical care of status epilepticus • Treatment counselling: side effects/toxicities of drugs, red flags, importance of adherence, maintaining treatment diary • Advice on prevention of seizures: regular medication, sleep 7-8 hrs, avoid excess TV/mobile/ photic stimulation, regular diet, lifestyle choices(avoid alcohol) • Evaluate any possibility of superimposed non-epileptic seizure • Training of MLP/ANM/ASHA on epilepsy • For excessive alcohol use, refer to ANM/MLP where psychosocial interventions are carried out for substance use disorders • Follow up visits for treatment monitoring & difficult patients under neurologist at STC centre • Basic management of co-morbidities (behaviour, cognition, reproductive health, bone health) • Alert to signs of abuse and neglect • Maintain upward referrals with paediatrician/physician at DH | REASONS FOR REFERRAL (centres with specialists like paediatrician, neurologist) • Redflag Signs • Progressive problems, rapid appearance of new symptoms • Recent injury . • Symptoms appearing after alcohol binge g • Status epilepticus after stabilization • Non response to adequate dose and duration of medication • Serious side effects • Neuroimaging | DISTRICT HOSPITALS • Careful evaluation of all referral patients, provide n specialized management for patients and refer back to PHC for follow up of management • Maintain communication, i ongoing clinical support and supervision of MOs at PHC • Laboratory investigation - CBC, liver function tests, antiepileptic drug levels, routine biochemistry, hemogram, lipid profile, vit D levels, TFT, CT brain (when necesary) • Monitor side effects of AED • Clinical Psychologist: counselling health services for persons with epilepsy or upon referral from PHC/UPHC [E6]
+- r o RED FLAG SIGNS o Fever . o Headache o Vomiting o Altered Sensorium o Severe Giddiness o Loss of function of body [E7]
+- AED– BROAD SPECTRUM (GENERALIZED SEIZURES) | DOSE (MAINTENANCE: MG/D) | ADVERSE EFFECTS [E8]
+- Sodium Valproate (avoid in women of child bearing age unless non responsive to other drugs) | m A Starting dose :200mg TDS h Maintenance Dose: 600-2400 | norexia, wt gain, nausea, vomiting, tremors, air loss, PCOS, thrombocytopenia [E9]
+- Lamotrigine | Starting dose: 25mg HS (Lower dose with VPA) S Maintenance Dose: 100-300 ri | edation, ataxia, dizziness, skin rash, SJS (lower sk with slow titration) [E10]
+
+[mode=extractive  grounded=True  latency={'retrieval': 6.2, 'generation': 0.3}]
+Decision support only, based on ICMR Standard Treatment Workflows; clinical judgement of the treating physician prevails.
+=================== dose of levetiracetam in status epilepticus
+Routed to: Epilepsy (1.00)
+Analysis: {'intents': ['drug_dosage', 'emergency'], 'care_level': None, 'populations': [], 'entities': [('Drug', 'levetiracetam')]}
+
+**ICMR STW – Epilepsy**
+_Emergency management — All levels_
+- Levetiracetam | c Starting dose: 250mg BD S Maintenance Dose: 1000-3000 p | omnolence, dizziness, cognitive slowing, sychosis [E1]
+- Levetiracetam 1500-3000 mg via NGT or [E2]
+- Levetiracetam 20-30 mg/kg IV at 5 mg/kg/min (max 3g) or [E3]
+- Lamotrigine | Starting dose: 25mg HS (Lower dose with VPA) S Maintenance Dose: 100-300 ri | edation, ataxia, dizziness, skin rash, SJS (lower sk with slow titration) [E4]
+- Oxcarbazepine | Starting dose: 150mg BD S Maintenance dose: 600 to 1800 h | edation, dizziness, ataxia, headache, yponateremia, skin rash [E5]
+- t Phenobarbitone Can be used for generalized also | Starting dose: 30mg HS S Maintenance dose: 60-180 p | edation, ataxia, depression, memory roblems, hyperactivity in children, skin rash [E6]
+- . Topiramate | i S Starting dose: 25mg OD w Maintenance Dose: 100-400 st | edation, somnolence, cognitive problems, eight loss, word finding difficulty, renal ones, seizure worsening [E7]
+- w Carbamazepine | S Starting dose: 100mg BD h Maintenance dose: 400-1200 si | edation, dizziness, ataxia, skin rash, SJS, yponatremia, seizure worsening in some tuations [E8]
+- PRIMARY HEALTH CENTRE (MEDICAL OFFICER) • Clinical diagnosis of epilepsy: detailed history from an eyewitness • Differentiate between provoked seizures and epilepsy (provoked due to fever, acute CNS insult, antibiotics, and metabolic causes) • Laboratory investigations: CBC, liver function tests, routine biochemistry, hemogram, lipd profile, vit D levels, TFT (whichever feasible) • Initiation of treatment: - Treat the patient if patient has epilepsy (2 or more episodes of unprovoked seizures) - Treat a single seizure if risk of recurrence is high as in patients with focal seizures,mentally retarded, neurological deficits having family history of seizures abnormalEEG, neuroimaging - Anti Epileptic Drug (AED broad spectrum, low dose, start low go slow, except status epilepticus) - Emergency medical care of status epilepticus • Treatment counselling: side effects/toxicities of drugs, red flags, importance of adherence, maintaining treatment diary • Advice on prevention of seizures: regular medication, sleep 7-8 hrs, avoid excess TV/mobile/ photic stimulation, regular diet, lifestyle choices(avoid alcohol) • Evaluate any possibility of superimposed non-epileptic seizure • Training of MLP/ANM/ASHA on epilepsy • For excessive alcohol use, refer to ANM/MLP where psychosocial interventions are carried out for substance use disorders • Follow up visits for treatment monitoring & difficult patients under neurologist at STC centre • Basic management of co-morbidities (behaviour, cognition, reproductive health, bone health) • Alert to signs of abuse and neglect • Maintain upward referrals with paediatrician/physician at DH | REASONS FOR REFERRAL (centres with specialists like paediatrician, neurologist) • Redflag Signs • Progressive problems, rapid appearance of new symptoms • Recent injury . • Symptoms appearing after alcohol binge g • Status epilepticus after stabilization • Non response to adequate dose and duration of medication • Serious side effects • Neuroimaging | DISTRICT HOSPITALS • Careful evaluation of all referral patients, provide n specialized management for patients and refer back to PHC for follow up of management • Maintain communication, i ongoing clinical support and supervision of MOs at PHC • Laboratory investigation - CBC, liver function tests, antiepileptic drug levels, routine biochemistry, hemogram, lipid profile, vit D levels, TFT, CT brain (when necesary) • Monitor side effects of AED • Clinical Psychologist: counselling health services for persons with epilepsy or upon referral from PHC/UPHC [E9]
+- s Phenytoin | A Starting dose: 200mg HS o Maintenance dose:200-400 p | taxia, sedation, gum hyperplasia, coarsening f facial features, hirsutism, memory roblems, osteomalacia & bone loss, skin rash [E10]
+
+[mode=extractive  grounded=True  latency={'retrieval': 6.6, 'generation': 0.3}]
+Decision support only, based on ICMR Standard Treatment Workflows; clinical judgement of the treating physician prevails.
+=================== how to repair a car gearbox
+Routed to: Ventral Hernia (0.28), Congenital Inguinal Hernias (0.21), Osteoarthritis (0.21)
+Analysis: {'intents': ['treatment'], 'care_level': None, 'populations': [], 'entities': []}
+
+**ICMR STW – Ventral Hernia**
+_Treatment — All levels_
+- 2-4 cm | IPOM, open sublay repair, onlay repair [E1]
+- CHOICE OF REPAIR [E2]
+- 4-8 cm | IPOM plus, open sublay repair, pnlay repair [E3]
+- < 2cm | Anatomical repair, IPOM (Open Intraperitoneal onlay mesh) [E4]
+- In general, ventral hernias should be repaired, as untreated hernias are at risk of life threatening complications. [E5]
+- Subxiphoid hernias | Mesh overlap will extend below diaphragm in case of IPOM or extraperitoneal repairs [E6]
+- Laparoscopic hernia repair suitable for defect size <6 cms absence of skin complications [E7]
+- Parastomal hernia | If stoma can be closed, then perform delayed repair, In case of permanent stoma, a ‘Sugarbaker’ technique is generally advi [E8]
+- Small midline primary hernias less than 2cm diameter may be closed primarily (anatomical repair). Larger hernias and all incisional hernias should undergo mesh reinforcement [E10]
+**ICMR STW – Congenital Inguinal Hernias**
+_Treatment — All levels_
+- TREATMENT OF CHOICE: Inguinal herniotomy or laparoscopic repair under general anaesthesia [E9]
+
+[mode=extractive  grounded=True  latency={'retrieval': 7.9, 'generation': 0.2}]
+Decision support only, based on ICMR Standard Treatment Workflows; clinical judgement of the treating physician prevails.
+=================== Uterotonic drugs for bleeding after delivery
+Routed to: Postpartum Haemorrhage (1.10)
+Analysis: {'intents': ['treatment'], 'care_level': None, 'populations': ['Pregnant woman', 'Lactating woman'], 'entities': [('ClinicalFeature', 'bleeding'), ('Drug', 'oxytocin'), ('Drug', 'misoprostol'), ('Drug', 'carboprost'), ('Drug', 'methylergometrine')]}
+
+**ICMR STW – Postpartum Haemorrhage**
+_Drugs & doses — All levels_
+- Give Inj. Oxytocin 10 IU IM (if not given after delivery) [E1]
+- Start Oxytocin infusion : 20 IU in 500 ml RL/NS @ 40-60 drops per minute [E7]
+- Tab Misoprostol (PGE1) 800 µg [E8]
+- Inj Carboprost (PGF2 alpha) 250 µg IM [E9]
+- Continue bimanual compression & Oxytocin infusion @10-20 units /hr [E10]
+_Treatment — All levels_
+- PPH to be used as early as possible irrespective of cause but definitely within three hours of delivery. It can be repeated after 30 minutes if bleeding persists Standard treatment for PPH must continue meanwhile [E2]
+- Bleeding not controlled [E3]
+- Bleeding controlled [E4]
+- Bleeding not controlled [E5]
+- Bleeding still not controlled [E6]
+
+[mode=extractive  grounded=True  latency={'retrieval': 8.5, 'generation': 0.2}]
+Decision support only, based on ICMR Standard Treatment Workflows; clinical judgement of the treating physician prevails.

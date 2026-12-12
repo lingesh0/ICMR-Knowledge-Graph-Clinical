@@ -1,0 +1,1852 @@
+[
+ {
+  "id": "cardiology-bradyarrhythmia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 37,
+  "icd10": [],
+  "seconds": 1.01,
+  "warning": ""
+ },
+ {
+  "id": "cardiology-cardiology-1-1",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 17,
+  "statements": 116,
+  "icd10": [],
+  "seconds": 1.41,
+  "warning": ""
+ },
+ {
+  "id": "cardiology-cardiology-1-3",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 106,
+  "icd10": [],
+  "seconds": 2.47,
+  "warning": ""
+ },
+ {
+  "id": "cardiology-cardiology-1-4",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 73,
+  "icd10": [],
+  "seconds": 6.54,
+  "warning": ""
+ },
+ {
+  "id": "cardiology-cardiology-1-5",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 17,
+  "statements": 68,
+  "icd10": [],
+  "seconds": 1.17,
+  "warning": ""
+ },
+ {
+  "id": "cardiology-cardiology-1-6",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 93,
+  "icd10": [],
+  "seconds": 0.6,
+  "warning": ""
+ },
+ {
+  "id": "cardiology-hypertension-in-adults",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 3,
+  "statements": 51,
+  "icd10": [],
+  "seconds": 1.16,
+  "warning": ""
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-acute-aortic-syndrome",
+  "pages": 2,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 116,
+  "icd10": [
+   "M31.4"
+  ],
+  "seconds": 2.19,
+  "warning": ""
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-acute-limb-ischemia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 16,
+  "statements": 66,
+  "icd10": [
+   "M62.26"
+  ],
+  "seconds": 0.75,
+  "warning": ""
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-chest-trauma",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 30,
+  "statements": 105,
+  "icd10": [
+   "S29.9"
+  ],
+  "seconds": 0.37,
+  "warning": ""
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-chronic-lower-limb-ischemia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 16,
+  "statements": 122,
+  "icd10": [
+   "M62.26"
+  ],
+  "seconds": 0.92,
+  "warning": ""
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-surgery-for-coronary-artery-disease",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 85,
+  "icd10": [
+   "I25.10"
+  ],
+  "seconds": 1.27,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-acne-and-rosacea",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 2,
+  "statements": 29,
+  "icd10": [
+   "L70-71"
+  ],
+  "seconds": 1.13,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-alopecia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 97,
+  "icd10": [
+   "L63.9"
+  ],
+  "seconds": 0.42,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-bacterial-skin-infections",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 33,
+  "statements": 111,
+  "icd10": [
+   "L01",
+   "L73.9",
+   "L08",
+   "L02",
+   "L03",
+   "A46",
+   "L00"
+  ],
+  "seconds": 0.55,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-cutaneous-adverse-drug-reactions-part-a",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 15,
+  "statements": 102,
+  "icd10": [
+   "L27.0"
+  ],
+  "seconds": 0.55,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-cutaneous-adverse-drug-reactions-part-b",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 60,
+  "icd10": [
+   "L27.0"
+  ],
+  "seconds": 1.08,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-dermatophytoses",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 3,
+  "statements": 14,
+  "icd10": [
+   "B35.9"
+  ],
+  "seconds": 0.62,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-eczema",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 41,
+  "icd10": [
+   "L20"
+  ],
+  "seconds": 0.65,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-immunobullous",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 96,
+  "icd10": [
+   "L13.8"
+  ],
+  "seconds": 0.65,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-psoriasis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 19,
+  "statements": 75,
+  "icd10": [
+   "L40"
+  ],
+  "seconds": 0.44,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-rational-use-of-topical-medications",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 66,
+  "icd10": [],
+  "seconds": 0.52,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-scabies",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 53,
+  "icd10": [
+   "B86"
+  ],
+  "seconds": 0.46,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-urticaria-and-angioedema",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 52,
+  "icd10": [
+   "L50.9"
+  ],
+  "seconds": 1.01,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-varicella-and-herpes-zoster",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 74,
+  "icd10": [
+   "B01-02"
+  ],
+  "seconds": 0.64,
+  "warning": ""
+ },
+ {
+  "id": "dermatology-vitiligo",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 4,
+  "statements": 58,
+  "icd10": [
+   "L80"
+  ],
+  "seconds": 0.9,
+  "warning": ""
+ },
+ {
+  "id": "ent-acute-rhinosinusitis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 50,
+  "icd10": [
+   "J01.90"
+  ],
+  "seconds": 0.7,
+  "warning": ""
+ },
+ {
+  "id": "ent-chronic-rhinosinusitis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 42,
+  "icd10": [
+   "J32.9"
+  ],
+  "seconds": 0.86,
+  "warning": ""
+ },
+ {
+  "id": "ent-epistaxis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 55,
+  "icd10": [
+   "R04.0"
+  ],
+  "seconds": 0.63,
+  "warning": ""
+ },
+ {
+  "id": "ent-hearing-impairment",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 67,
+  "icd10": [
+   "H90.5"
+  ],
+  "seconds": 0.86,
+  "warning": ""
+ },
+ {
+  "id": "ent-neck-space-infection",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 50,
+  "icd10": [
+   "J36",
+   "J39.0"
+  ],
+  "seconds": 0.67,
+  "warning": ""
+ },
+ {
+  "id": "ent-otorrhoea",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 54,
+  "icd10": [
+   "H92.10"
+  ],
+  "seconds": 0.69,
+  "warning": ""
+ },
+ {
+  "id": "ent-pharyngitis-and-sore-throat",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 53,
+  "icd10": [
+   "J02"
+  ],
+  "seconds": 0.93,
+  "warning": ""
+ },
+ {
+  "id": "endocrinology-approach-to-hyponatremia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 3,
+  "statements": 72,
+  "icd10": [
+   "E87.1"
+  ],
+  "seconds": 0.26,
+  "warning": ""
+ },
+ {
+  "id": "endocrinology-diabetes-mellitus-type-1",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 27,
+  "icd10": [
+   "E10"
+  ],
+  "seconds": 0.85,
+  "warning": ""
+ },
+ {
+  "id": "endocrinology-diabetes-mellitus-type-2",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 69,
+  "icd10": [
+   "E11"
+  ],
+  "seconds": 0.66,
+  "warning": ""
+ },
+ {
+  "id": "endocrinology-diabetic-ketoacidosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 56,
+  "icd10": [
+   "E11.10"
+  ],
+  "seconds": 0.56,
+  "warning": ""
+ },
+ {
+  "id": "endocrinology-fragility-fractures",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 49,
+  "icd10": [
+   "Z87.31"
+  ],
+  "seconds": 0.27,
+  "warning": ""
+ },
+ {
+  "id": "endocrinology-hypothyroidism",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 4,
+  "statements": 34,
+  "icd10": [
+   "E03.9"
+  ],
+  "seconds": 1.66,
+  "warning": ""
+ },
+ {
+  "id": "gastroenterology-gastrointestinal-bleed-part-a",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 66,
+  "icd10": [
+   "K92.2"
+  ],
+  "seconds": 1.47,
+  "warning": ""
+ },
+ {
+  "id": "gastroenterology-gastrointestinal-bleed-part-b",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 48,
+  "icd10": [
+   "K92.2"
+  ],
+  "seconds": 0.93,
+  "warning": ""
+ },
+ {
+  "id": "gastroenterology-jaundice",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 36,
+  "icd10": [
+   "R17"
+  ],
+  "seconds": 0.69,
+  "warning": ""
+ },
+ {
+  "id": "gastroenterology-liver-failure",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 69,
+  "icd10": [
+   "K72.90"
+  ],
+  "seconds": 0.81,
+  "warning": ""
+ },
+ {
+  "id": "general-surgery-appendicitis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 55,
+  "icd10": [
+   "K35"
+  ],
+  "seconds": 0.67,
+  "warning": ""
+ },
+ {
+  "id": "general-surgery-common-bile-duct-stone",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 66,
+  "icd10": [],
+  "seconds": 0.45,
+  "warning": ""
+ },
+ {
+  "id": "general-surgery-diabetic-foot",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 64,
+  "icd10": [
+   "Z86.31"
+  ],
+  "seconds": 1.08,
+  "warning": ""
+ },
+ {
+  "id": "general-surgery-gall-stone-disease",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 95,
+  "icd10": [
+   "K80.20"
+  ],
+  "seconds": 0.57,
+  "warning": ""
+ },
+ {
+  "id": "general-surgery-ventral-hernia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 4,
+  "statements": 60,
+  "icd10": [
+   "K43.9"
+  ],
+  "seconds": 0.75,
+  "warning": ""
+ },
+ {
+  "id": "haematology-sickle-cell-disease",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 54,
+  "icd10": [
+   "D57"
+  ],
+  "seconds": 1.34,
+  "warning": ""
+ },
+ {
+  "id": "infertility-female-infertility",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 108,
+  "icd10": [
+   "N97",
+   "N46.9"
+  ],
+  "seconds": 1.1,
+  "warning": ""
+ },
+ {
+  "id": "interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 17,
+  "statements": 100,
+  "icd10": [],
+  "seconds": 1.88,
+  "warning": ""
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-haemoptysis",
+  "pages": 2,
+  "ocr_pages": 0,
+  "sections": 44,
+  "statements": 213,
+  "icd10": [
+   "R04.2"
+  ],
+  "seconds": 1.04,
+  "warning": ""
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-obstructive-jaundice",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 26,
+  "statements": 112,
+  "icd10": [
+   "K83.1"
+  ],
+  "seconds": 1.82,
+  "warning": ""
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-stroke",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 28,
+  "statements": 140,
+  "icd10": [
+   "I63.9"
+  ],
+  "seconds": 1.57,
+  "warning": ""
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-vaginal-bleeding",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 19,
+  "statements": 129,
+  "icd10": [
+   "H90.5",
+   "D25",
+   "N84"
+  ],
+  "seconds": 1.97,
+  "warning": ""
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-varicose-veins",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 109,
+  "icd10": [
+   "I83"
+  ],
+  "seconds": 2.1,
+  "warning": ""
+ },
+ {
+  "id": "interventional-radiology-therapies-for-primary-liver-tumors",
+  "pages": 2,
+  "ocr_pages": 0,
+  "sections": 31,
+  "statements": 129,
+  "icd10": [
+   "C22.8"
+  ],
+  "seconds": 1.98,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-feeds-fluids-in-neonates",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 70,
+  "icd10": [
+   "R63.3"
+  ],
+  "seconds": 0.76,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-neonatal-emergency-triage",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 20,
+  "statements": 100,
+  "icd10": [],
+  "seconds": 0.38,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-neonatal-hypoglycemia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 66,
+  "icd10": [
+   "P70.4"
+  ],
+  "seconds": 0.5,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-neonatal-jaundice",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 15,
+  "statements": 76,
+  "icd10": [
+   "P59.9"
+  ],
+  "seconds": 0.57,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-neonatal-seizures",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 91,
+  "icd10": [
+   "P90"
+  ],
+  "seconds": 0.44,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-neonatal-transport",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 74,
+  "icd10": [],
+  "seconds": 0.36,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-post-asphyxial-management-of-newborn",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 87,
+  "icd10": [
+   "P21.0"
+  ],
+  "seconds": 0.55,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-respiratory-distress-in-newborn",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 47,
+  "icd10": [
+   "P22.0"
+  ],
+  "seconds": 0.28,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-sepsis-neonates",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 66,
+  "icd10": [
+   "P36"
+  ],
+  "seconds": 0.84,
+  "warning": ""
+ },
+ {
+  "id": "neonatology-thermal-care-newborn",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 57,
+  "icd10": [
+   "P81.8"
+  ],
+  "seconds": 0.53,
+  "warning": ""
+ },
+ {
+  "id": "nephrology-acute-kidney-injury",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 90,
+  "icd10": [],
+  "seconds": 0.76,
+  "warning": ""
+ },
+ {
+  "id": "nephrology-chronic-kidney-disease",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 89,
+  "icd10": [],
+  "seconds": 0.71,
+  "warning": ""
+ },
+ {
+  "id": "nephrology-glomerular-diseases",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 100,
+  "icd10": [
+   "N00"
+  ],
+  "seconds": 1.12,
+  "warning": ""
+ },
+ {
+  "id": "nephrology-haemodialysis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 3,
+  "statements": 40,
+  "icd10": [
+   "N00"
+  ],
+  "seconds": 2.19,
+  "warning": ""
+ },
+ {
+  "id": "nephrology-peritoneal-dialysis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 2,
+  "statements": 38,
+  "icd10": [],
+  "seconds": 2.4,
+  "warning": ""
+ },
+ {
+  "id": "nephrology-urinary-tract-infection",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 17,
+  "statements": 106,
+  "icd10": [],
+  "seconds": 0.91,
+  "warning": ""
+ },
+ {
+  "id": "neurology-acute-paralysis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 72,
+  "icd10": [
+   "G82",
+   "G83"
+  ],
+  "seconds": 0.41,
+  "warning": ""
+ },
+ {
+  "id": "neurology-dementia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 50,
+  "icd10": [
+   "F02",
+   "F03",
+   "G30"
+  ],
+  "seconds": 0.92,
+  "warning": ""
+ },
+ {
+  "id": "neurology-epilepsy",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 55,
+  "icd10": [
+   "G40"
+  ],
+  "seconds": 1.64,
+  "warning": ""
+ },
+ {
+  "id": "neurology-headache",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 78,
+  "icd10": [
+   "G43-44"
+  ],
+  "seconds": 1.33,
+  "warning": ""
+ },
+ {
+  "id": "neurology-neuroinfections",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 2,
+  "statements": 31,
+  "icd10": [
+   "G03.9"
+  ],
+  "seconds": 2.82,
+  "warning": ""
+ },
+ {
+  "id": "neurology-stroke",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 66,
+  "icd10": [
+   "I63",
+   "I64"
+  ],
+  "seconds": 1.42,
+  "warning": ""
+ },
+ {
+  "id": "neurosurgery-brain-tumors",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 57,
+  "icd10": [],
+  "seconds": 0.88,
+  "warning": ""
+ },
+ {
+  "id": "neurosurgery-head-injury",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 16,
+  "statements": 89,
+  "icd10": [],
+  "seconds": 1.92,
+  "warning": ""
+ },
+ {
+  "id": "neurosurgery-spinal-injury",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 143,
+  "icd10": [],
+  "seconds": 1.51,
+  "warning": ""
+ },
+ {
+  "id": "obstetrics-gynaecology-antenatal-management-of-normal-pregnancy",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 25,
+  "icd10": [],
+  "seconds": 1.39,
+  "warning": ""
+ },
+ {
+  "id": "obstetrics-gynaecology-dilatation-and-curettage",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 34,
+  "icd10": [],
+  "seconds": 0.86,
+  "warning": ""
+ },
+ {
+  "id": "obstetrics-gynaecology-heavy-menstrual-bleeding",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 90,
+  "icd10": [],
+  "seconds": 1.05,
+  "warning": ""
+ },
+ {
+  "id": "obstetrics-gynaecology-hysterectomy-for-benign-gynaecological-conditions",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 58,
+  "icd10": [],
+  "seconds": 0.73,
+  "warning": ""
+ },
+ {
+  "id": "obstetrics-gynaecology-postpartum-haemorrhage",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 71,
+  "icd10": [],
+  "seconds": 0.67,
+  "warning": ""
+ },
+ {
+  "id": "obstetrics-gynaecology-uterine-fibroids-and-polyps",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 90,
+  "icd10": [],
+  "seconds": 0.57,
+  "warning": ""
+ },
+ {
+  "id": "oncology-breast-cancer",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 53,
+  "icd10": [],
+  "seconds": 1.11,
+  "warning": ""
+ },
+ {
+  "id": "oncology-lip-and-oral-cancer",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 76,
+  "icd10": [],
+  "seconds": 0.37,
+  "warning": ""
+ },
+ {
+  "id": "oncology-lung-cancer",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 98,
+  "icd10": [
+   "C34.90"
+  ],
+  "seconds": 0.52,
+  "warning": ""
+ },
+ {
+  "id": "ophthalmology-cataract",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 68,
+  "icd10": [
+   "H25.9"
+  ],
+  "seconds": 0.86,
+  "warning": ""
+ },
+ {
+  "id": "ophthalmology-diabetic-retinopathy",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 60,
+  "icd10": [
+   "E11.31"
+  ],
+  "seconds": 0.88,
+  "warning": ""
+ },
+ {
+  "id": "ophthalmology-glaucoma",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 86,
+  "icd10": [
+   "H40.9"
+  ],
+  "seconds": 0.77,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-ankle-fractures",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 78,
+  "icd10": [
+   "S82"
+  ],
+  "seconds": 1.36,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-distal-femur-fractures",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 85,
+  "icd10": [
+   "S72.40"
+  ],
+  "seconds": 2.49,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-fracture-distal-end-radius",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 74,
+  "icd10": [
+   "S62"
+  ],
+  "seconds": 0.66,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-fracture-neck-of-femur",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 47,
+  "icd10": [
+   "S72.0"
+  ],
+  "seconds": 0.32,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-hip-osteoarthritis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 44,
+  "icd10": [
+   "M16"
+  ],
+  "seconds": 0.27,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-intertrochanteric-femoral-fractures",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 50,
+  "icd10": [
+   "S72"
+  ],
+  "seconds": 0.38,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-low-back-pain",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 4,
+  "statements": 81,
+  "icd10": [
+   "M54"
+  ],
+  "seconds": 0.91,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-neck-pain",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 69,
+  "icd10": [
+   "M54"
+  ],
+  "seconds": 0.7,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-open-fracture",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 103,
+  "icd10": [
+   "S82.89"
+  ],
+  "seconds": 0.72,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-osteoarthritis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 52,
+  "icd10": [
+   "M19"
+  ],
+  "seconds": 0.56,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-septic-arthritis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 83,
+  "icd10": [],
+  "seconds": 1.71,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-supracondylar-fracture",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 56,
+  "icd10": [
+   "S42.41"
+  ],
+  "seconds": 0.78,
+  "warning": ""
+ },
+ {
+  "id": "orthopaedics-tibial-plateau-fractures",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 2,
+  "statements": 90,
+  "icd10": [
+   "S82.10"
+  ],
+  "seconds": 0.77,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-cardiology-acute-rheumatic-fever",
+  "pages": 2,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 161,
+  "icd10": [
+   "I01.9"
+  ],
+  "seconds": 1.7,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-cardiology-critical-heart-disease-in-the-newborn",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 62,
+  "icd10": [
+   "P09.5"
+  ],
+  "seconds": 1.42,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-cardiology-kawasaki-disease",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 79,
+  "icd10": [
+   "M30.3"
+  ],
+  "seconds": 1.4,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-cardiology-left-to-right-shunt-lesions",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 67,
+  "icd10": [
+   "Q21.8"
+  ],
+  "seconds": 0.49,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-cardiology-pediatric-heart-failure",
+  "pages": 2,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 139,
+  "icd10": [],
+  "seconds": 1.72,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-cardiology-tachyarrhythmia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 85,
+  "icd10": [
+   "P29.11"
+  ],
+  "seconds": 0.51,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-surgery-acute-scrotum-in-children",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 43,
+  "icd10": [
+   "N50.8"
+  ],
+  "seconds": 1.06,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-surgery-congenital-inguinal-hernias",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 52,
+  "icd10": [
+   "K46"
+  ],
+  "seconds": 0.48,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-surgery-constipation",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 59,
+  "icd10": [
+   "K59.0"
+  ],
+  "seconds": 1.16,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-surgery-empyema-thoracis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 89,
+  "icd10": [
+   "J86"
+  ],
+  "seconds": 0.79,
+  "warning": ""
+ },
+ {
+  "id": "paediatric-surgery-undescended-testis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 70,
+  "icd10": [
+   "Q53.9"
+  ],
+  "seconds": 1.19,
+  "warning": ""
+ },
+ {
+  "id": "paediatrics-acute-encephalitis-syndrome",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 67,
+  "icd10": [
+   "G04"
+  ],
+  "seconds": 1.13,
+  "warning": ""
+ },
+ {
+  "id": "paediatrics-dengue-fever",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 53,
+  "icd10": [
+   "A90"
+  ],
+  "seconds": 0.91,
+  "warning": ""
+ },
+ {
+  "id": "paediatrics-diarrhea",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 13,
+  "statements": 112,
+  "icd10": [
+   "R19.7"
+  ],
+  "seconds": 2.42,
+  "warning": ""
+ },
+ {
+  "id": "paediatrics-fever-in-children",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 99,
+  "icd10": [
+   "R50"
+  ],
+  "seconds": 0.98,
+  "warning": ""
+ },
+ {
+  "id": "paediatrics-sepsis-and-septic-shock-in-children",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 67,
+  "icd10": [],
+  "seconds": 3.58,
+  "warning": ""
+ },
+ {
+  "id": "paediatrics-severe-acute-malnutrition",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 58,
+  "icd10": [
+   "E43"
+  ],
+  "seconds": 2.52,
+  "warning": ""
+ },
+ {
+  "id": "paediatrics-severe-pneumonia",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 3,
+  "statements": 26,
+  "icd10": [
+   "J18.9"
+  ],
+  "seconds": 1.32,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-alcohol-use-disorders",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 92,
+  "icd10": [
+   "F10"
+  ],
+  "seconds": 2.2,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-anxiety-disorder",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 3,
+  "statements": 20,
+  "icd10": [
+   "F40-F42"
+  ],
+  "seconds": 1.07,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-child-behavioral-disorder",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 91,
+  "icd10": [
+   "F90-98"
+  ],
+  "seconds": 0.98,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-childhood-emotional-disorders",
+  "pages": 2,
+  "ocr_pages": 0,
+  "sections": 10,
+  "statements": 62,
+  "icd10": [],
+  "seconds": 1.06,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-depression",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 61,
+  "icd10": [
+   "F45"
+  ],
+  "seconds": 1.36,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-developmental-problems",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 32,
+  "icd10": [
+   "F70-89"
+  ],
+  "seconds": 2.02,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-psychosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 45,
+  "icd10": [
+   "F20-29"
+  ],
+  "seconds": 1.54,
+  "warning": ""
+ },
+ {
+  "id": "psychiatry-somatoform-disorder",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 82,
+  "icd10": [
+   "F45"
+  ],
+  "seconds": 1.22,
+  "warning": ""
+ },
+ {
+  "id": "pulmonology-acute-respiratory-infections",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 15,
+  "statements": 66,
+  "icd10": [
+   "J09-J18"
+  ],
+  "seconds": 1.35,
+  "warning": ""
+ },
+ {
+  "id": "pulmonology-asthma",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 16,
+  "statements": 83,
+  "icd10": [
+   "J45"
+  ],
+  "seconds": 0.83,
+  "warning": ""
+ },
+ {
+  "id": "pulmonology-chronic-obstructive-pulmonary-disease",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 93,
+  "icd10": [
+   "J44.9"
+  ],
+  "seconds": 1.06,
+  "warning": ""
+ },
+ {
+  "id": "pulmonology-respiratory-failure",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 35,
+  "icd10": [
+   "J96.0"
+  ],
+  "seconds": 1.0,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-adult-abdominal-tb",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 88,
+  "icd10": [
+   "A18.3"
+  ],
+  "seconds": 0.54,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-adult-lymphadenopathy",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 11,
+  "statements": 80,
+  "icd10": [
+   "A18.2"
+  ],
+  "seconds": 0.41,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-adult-tuberculous-meningitis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 69,
+  "icd10": [],
+  "seconds": 1.2,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-antitubercular-therapy-induced-hepatitis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 96,
+  "icd10": [],
+  "seconds": 1.0,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-female-genital-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 80,
+  "icd10": [
+   "A18.17"
+  ],
+  "seconds": 0.41,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-genitourinary-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 52,
+  "icd10": [],
+  "seconds": 0.53,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-intraocular-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 64,
+  "icd10": [
+   "A18.3"
+  ],
+  "seconds": 0.43,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-microbiological-diagnosis-of-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 34,
+  "icd10": [],
+  "seconds": 0.71,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-musculoskeletal-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 8,
+  "statements": 88,
+  "icd10": [
+   "A18.0"
+  ],
+  "seconds": 0.41,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-ntep-treatment-regimens",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 89,
+  "icd10": [],
+  "seconds": 1.48,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-paediatric-abdominal-tb",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 66,
+  "icd10": [
+   "A18.31"
+  ],
+  "seconds": 1.14,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-paediatric-intrathoracic-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 23,
+  "statements": 193,
+  "icd10": [
+   "A15"
+  ],
+  "seconds": 0.81,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-paediatric-lymph-node-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 37,
+  "icd10": [
+   "A18.2"
+  ],
+  "seconds": 0.64,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-paediatric-osteoarticular-tb",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 14,
+  "statements": 120,
+  "icd10": [],
+  "seconds": 0.54,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-paediatric-tubercular-meningitis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 6,
+  "statements": 101,
+  "icd10": [
+   "A17.0"
+  ],
+  "seconds": 0.82,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-pericardial-tb",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 84,
+  "icd10": [
+   "A18.84"
+  ],
+  "seconds": 0.37,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-pleural-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 78,
+  "icd10": [
+   "A15.6"
+  ],
+  "seconds": 0.37,
+  "warning": ""
+ },
+ {
+  "id": "tuberculosis-skin-tuberculosis",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 5,
+  "statements": 73,
+  "icd10": [],
+  "seconds": 0.64,
+  "warning": ""
+ },
+ {
+  "id": "urology-acute-urinary-retention-in-men",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 16,
+  "statements": 69,
+  "icd10": [],
+  "seconds": 1.73,
+  "warning": ""
+ },
+ {
+  "id": "urology-gross-haematuria",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 16,
+  "statements": 76,
+  "icd10": [],
+  "seconds": 0.66,
+  "warning": ""
+ },
+ {
+  "id": "urology-male-infertility",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 12,
+  "statements": 91,
+  "icd10": [],
+  "seconds": 1.43,
+  "warning": ""
+ },
+ {
+  "id": "urology-renal-and-ureteric-stones",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 7,
+  "statements": 56,
+  "icd10": [],
+  "seconds": 0.86,
+  "warning": ""
+ },
+ {
+  "id": "urology-scrotal-swelling",
+  "pages": 1,
+  "ocr_pages": 0,
+  "sections": 9,
+  "statements": 53,
+  "icd10": [
+   "N50.89"
+  ],
+  "seconds": 1.02,
+  "warning": ""
+ }
+]

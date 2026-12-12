@@ -1,0 +1,20 @@
+{
+ "n": 10,
+ "hit@1": null,
+ "hit@3": null,
+ "mrr": null,
+ "abstain_correct": "1/10",
+ "answer_contains_fact": null,
+ "grounded_rate": null,
+ "latency_ms_p50": 3.2,
+ "latency_ms_p95": 4.1
+}
+FAIL: {'q': 'how to repair a car gearbox', 'expected': [], 'routed': ['general-surgery-ventral-hernia', 'paediatric-surgery-congenital-inguinal-hernias', 'orthopaedics-osteoarthritis'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'What is the best mutual fund to invest in this year?', 'expected': [], 'routed': ['psychiatry-child-behavioral-disorder', 'paediatrics-severe-pneumonia', 'pulmonology-asthma'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'How do I bake a chocolate cake without eggs?', 'expected': [], 'routed': ['dermatology-scabies'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'Write a Python function to reverse a linked list', 'expected': [], 'routed': ['urology-male-infertility', 'psychiatry-depression'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'Who won the last cricket world cup?', 'expected': [], 'routed': ['ophthalmology-glaucoma', 'psychiatry-developmental-problems'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'Anti-snake venom dose after a viper bite', 'expected': [], 'routed': ['nephrology-acute-kidney-injury'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'Post exposure rabies vaccination schedule after a dog bite', 'expected': [], 'routed': ['paediatrics-severe-pneumonia', 'nephrology-haemodialysis', 'paediatrics-acute-encephalitis-syndrome'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'Organophosphorus poisoning - atropine and pralidoxime', 'expected': [], 'routed': ['interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}
+FAIL: {'q': 'Artemisinin combination therapy for falciparum malaria', 'expected': [], 'routed': ['neurology-neuroinfections', 'paediatrics-acute-encephalitis-syndrome', 'paediatrics-fever-in-children'], 'rank': None, 'abstained': False, 'answer_ok': None, 'grounded': True, 'mode': 'extractive'}

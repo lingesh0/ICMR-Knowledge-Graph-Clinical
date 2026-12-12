@@ -1,0 +1,303 @@
+$ python -m stwkg.cli catalog --live
+{
+ "guidelines": 160,
+ "by_specialty": {
+  "Cardiology": 7,
+  "Cardiothoracic & Vascular Surgery": 5,
+  "Dermatology": 14,
+  "ENT": 7,
+  "Endocrinology": 6,
+  "Gastroenterology": 4,
+  "General Surgery": 5,
+  "Haematology": 1,
+  "Infertility": 1,
+  "Interventional Radiology": 7,
+  "Neonatology": 10,
+  "Nephrology": 6,
+  "Neurology": 6,
+  "Neurosurgery": 3,
+  "Obstetrics & Gynaecology": 6,
+  "Oncology": 3,
+  "Ophthalmology": 3,
+  "Orthopaedics": 13,
+  "Paediatric Cardiology": 6,
+  "Paediatric Surgery": 5,
+  "Paediatrics": 7,
+  "Psychiatry": 8,
+  "Pulmonology": 4,
+  "Tuberculosis": 18,
+  "Urology": 5
+ }
+}
+[exit 0]
+$ python -m stwkg.cli download
+[download] ok   1768823345_cardiology_1-3.pdf (265 KB)
+[download] ok   1768823343_cardiology_1-1.pdf (271 KB)
+[download] ok   1768823342_cardiology_1-4.pdf (321 KB)
+[download] ok   1768823342_cardiology_1-6.pdf (191 KB)
+[download] ok   1768823342_cardiology_1-5.pdf (335 KB)
+[download] ok   1726643579_1_acute_aortic_syndrome.pdf (505 KB)
+[download] ok   1726643578_3_chest_trauma.pdf (1573 KB)
+[download] ok   1726643577_2_acute_limb_ischemia.pdf (276 KB)
+[download] ok   1726643576_5_surgery_for_cad.pdf (239 KB)
+[download] ok   1726643577_4_chronic_lower_limb_ischemia.pdf (640 KB)
+[download] ok   1778941063_hypertensioninadults_final.pdf (3220 KB)
+[download] ok   1725967368_bacterial_skin_infections.pdf (352 KB)
+[download] ok   1725967368_alopecia.pdf (410 KB)
+[download] ok   1771492063_bradyarrthymia13_2_2.pdf (5842 KB)
+[download] ok   1725967368_acne_roseacea.pdf (473 KB)
+[download] ok   1725967367_cutaneous_part_a.pdf (362 KB)
+[download] ok   1725967367_dermatophytoses.pdf (382 KB)
+[download] ok   1725967367_cutaneous_part_b.pdf (381 KB)
+[download] ok   1725967367_eczema.pdf (385 KB)
+[download] ok   1725967366_immunobullous.pdf (435 KB)
+[download] ok   1725967365_rational_use_of_topical_medications.pdf (469 KB)
+[download] ok   1725967364_varicella__herpes_zoster.pdf (505 KB)
+[download] ok   1725967365_urticaria_and_angioedema.pdf (470 KB)
+[download] ok   1725967365_scabies.pdf (488 KB)
+[download] ok   1725967363_vitiligo.pdf (428 KB)
+[download] ok   1725967366_psoriasis.pdf (415 KB)
+[download] ok   1725952350_ent_hearing_impairment.pdf (329 KB)
+[download] ok   1725952292_ent_acute_rhinosinusitis.pdf (889 KB)
+[download] ok   1725952351_ent_epistaxis.pdf (971 KB)
+[download] ok   1725952351_ent_chronic_rhinosinusitis.pdf (1246 KB)
+[download] ok   1725952350_ent_neck_space_infection.pdf (893 KB)
+[download] ok   1725952349_ent_pharyngitis_and_sore_throat.pdf (894 KB)
+[download] ok   1725952350_ent_otorrhoea.pdf (868 KB)
+[download] ok   1726567243_approach_to_hyponatremia.pdf (371 KB)
+[download] ok   1726567249_diabetes_mellitus_type_1.pdf (384 KB)
+[download] ok   1726567245_diabetes_mellitus_type_2.pdf (324 KB)
+[download] ok   1726567244_diabetic_ketoacidosis.pdf (336 KB)
+[download] ok   1726567244_fragility_fractures.pdf (344 KB)
+[download] ok   1726567564_gastrointestinal_bleed_part_a.pdf (389 KB)
+[download] ok   1726567564_gastrointestinal_bleed_part_b.pdf (351 KB)
+[download] ok   1726567564_jaundice.pdf (322 KB)
+[download] ok   1726567562_liver_failure.pdf (318 KB)
+[download] ok   1726567243_hypothyroidism.pdf (1058 KB)
+[download] ok   1726567742_diabetic_foot.pdf (320 KB)
+[download] ok   1726567742_gall_stone_disease.pdf (317 KB)
+[download] ok   1726567741_ventral_hernia.pdf (194 KB)
+[download] ok   1726568229_sickle_cell_disease.pdf (437 KB)
+[download] ok   1726568410_female_infertility.pdf (371 KB)
+[download] ok   1726567743_appendicitis.pdf (359 KB)
+[download] ok   1726567743_common_bile_duct_stone.pdf (323 KB)
+[download] ok   1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf (3994 KB)
+[download] ok   1726644019_4_image_guided_management_of_obstructive_jaundice.pdf (2475 KB)
+[download] ok   1726644012_6_image_guided_management_of_vaginal_bleeding.pdf (3761 KB)
+[download] ok   1726644027_2_image_guided_management_of_haemoptysis.pdf (10557 KB)
+[download] ok   1726568622_feeds_fluids_in_neonates.pdf (372 KB)
+[download] ok   1726568620_neonatal_emergency_triage.pdf (344 KB)
+[download] ok   1726568620_neonatal_hypoglycemia.pdf (341 KB)
+[download] ok   1726568620_neonatal_jaundice.pdf (367 KB)
+[download] ok   1726568620_neonatal_seizures.pdf (363 KB)
+[download] ok   1726568619_neonatal_transport.pdf (340 KB)
+[download] ok   1726568619_post_asphyxial.pdf (421 KB)
+[download] ok   1726568619_respiratory_distress.pdf (438 KB)
+[download] ok   1726568618_sepsis_neonates.pdf (347 KB)
+[download] ok   1726568617_thermal_care_newborn.pdf (400 KB)
+[download] ok   1726644027_3_therapies_for_primary_liver_tumors.pdf (8809 KB)
+[download] ok   1784807239_acutekidneyinjury-updated.pdf (1901 KB)
+[download] ok   1784807344_chronickidneydisease-updated.pdf (2598 KB)
+[download] ok   1784807343_hemodialysis-new2.pdf (2292 KB)
+[download] ok   1784807344_glomerulardiseases-updated.pdf (3551 KB)
+[download] ok   1726644021_5_image_guided_management_of_stroke.pdf (14944 KB)
+[download] ok   1784807341_peritonealdialysis-new1.pdf (3400 KB)
+[download] ok   1725952345_neurology_dementia.pdf (777 KB)
+[download] ok   1725952346_neurology_acute_paralysis.pdf (768 KB)
+[download] ok   1784807340_uti.pdf (2773 KB)
+[download] ok   1725952345_neurology_epilepsy.pdf (781 KB)
+[download] ok   1725952344_neurology_headache.pdf (832 KB)
+[download] ok   1726645069_1_brain_tumors.pdf (394 KB)
+[download] ok   1725952342_neurology_stroke.pdf (788 KB)
+[download] ok   1726645069_2_head_injury.pdf (317 KB)
+[download] ok   1725952343_neurology_neuroinfections.pdf (1510 KB)
+[download] ok   1726645068_3_spinal_injury.pdf (267 KB)
+[download] ok   1771568619_ante-natalmanagementofnormalpregnancy-7.pdf (250 KB)
+[download] ok   1768382529_updateddc.pdf (235 KB)
+[download] ok   1768382529_updatedheavymenstrualbleeding.pdf (452 KB)
+[download] ok   1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf (325 KB)
+[download] ok   1768382529_updateduterinefibroidsandpolyps.pdf (241 KB)
+[download] ok   1726568905_breast_cancer.pdf (346 KB)
+[download] ok   1726568903_lip_and_oral_cancer.pdf (427 KB)
+[download] ok   1726568902_lung_cancer.pdf (423 KB)
+[download] ok   1726569103_cataract.pdf (369 KB)
+[download] ok   1726569102_diabetic_retinopathy.pdf (345 KB)
+[download] ok   1726569102_glaucoma.pdf (322 KB)
+[download] ok   1726645316_1_ankle_fractures.pdf (738 KB)
+[download] ok   1726645316_2_distal_femur_fractures.pdf (843 KB)
+[download] ok   1726645316_3_fracture_distal_end_radius.pdf (557 KB)
+[download] ok   1726645315_5_hip_oa.pdf (271 KB)
+[download] ok   1726645315_4_fracture_neck_of_femur.pdf (518 KB)
+[download] ok   1726645314_6_intertrochanteric_femoral_fractures.pdf (400 KB)
+[download] ok   1726645314_7_low_back_pain.pdf (491 KB)
+[download] ok   1726645314_8_neck_pain.pdf (516 KB)
+[download] ok   1726645314_9_open_fracture.pdf (481 KB)
+[download] ok   1726644017_7_image_guided_management_of_varicose_veins.pdf (35710 KB)
+[download] ok   1768382528_updatedpostpartumhaemorrhage.pdf (212 KB)
+[download] ok   1726645313_10_osteoarthritis.pdf (349 KB)
+[download] ok   1728474671_septic.pdf (383 KB)
+[download] ok   1728474669_supracondylar_fracture.pdf (378 KB)
+[download] ok   1742815718_tibialplateaufractures.pdf (541 KB)
+[download] ok   1726651147_2_critical_heart_disease_in_the_newborn.pdf (742 KB)
+[download] ok   1726651147_1_acute_rheumatic_fever.pdf (951 KB)
+[download] ok   1726651146_4_kawasaki_disease_new.pdf (837 KB)
+[download] ok   1726569369_acute_scrotum_in_children.pdf (319 KB)
+[download] ok   1726651145_5_left_to_right_shunt_lesions.pdf (1032 KB)
+[download] ok   1726569368_congenital_inguinal_hernias.pdf (318 KB)
+[download] ok   1726569368_empyema_thoracis.pdf (386 KB)
+[download] ok   1726651147_3_pediatric_heart_failure.pdf (1210 KB)
+[download] ok   1726569368_constipation.pdf (331 KB)
+[download] ok   1726651144_6_tachyarrhythmia.pdf (1264 KB)
+[download] ok   1726569367_undescended_testis.pdf (330 KB)
+[download] ok   1725959608_paediatrics_acute_encephalitis_syndrome.pdf (797 KB)
+[download] ok   1725952338_paediatrics_fever_in_children.pdf (813 KB)
+[download] ok   1725952338_paediatrics_dengue_fever.pdf (860 KB)
+[download] ok   1725952338_paediatrics_diarrhea.pdf (816 KB)
+[download] ok   1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf (762 KB)
+[download] ok   1725952337_paediatrics_severe_acute_malnutrition.pdf (779 KB)
+[download] ok   1725952336_paediatrics_severe_pneumonia.pdf (826 KB)
+[download] ok   1725952332_psychiatry_child_behavioral_disorder.pdf (840 KB)
+[download] ok   1725952333_psychiatry_anxiety_disorder.pdf (1234 KB)
+[download] ok   1725952332_psychiatry_childhood_emotional_disorders.pdf (935 KB)
+[download] ok   1725952332_psychiatry_depression.pdf (792 KB)
+[download] ok   1725952333_psychiatry_developmental_problems.pdf (1356 KB)
+[download] ok   1725952331_psychiatry_psychosis.pdf (1251 KB)
+[download] ok   1725952330_psychiatry_somatoform_disorder.pdf (1372 KB)
+[download] ok   1725963734_pulmonology_acute_respiratory_infections.pdf (1699 KB)
+[download] ok   1725952329_pulmonology_asthma.pdf (769 KB)
+[download] ok   1725952328_pulmonology_respiratory_failure.pdf (809 KB)
+[download] ok   1725964690_1_adult_abdominal_tb_18032022.pdf (312 KB)
+[download] ok   1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf (1008 KB)
+[download] ok   1725964690_2_adult_lymphadenopathy_18032022.pdf (429 KB)
+[download] ok   1725964686_3_antitubercular_therapy_hepatitis_18032022.pdf (293 KB)
+[download] ok   1725964688_6_adult_tbm_21032022.pdf (362 KB)
+[download] ok   1725964688_8_fgtm_15032022.pdf (339 KB)
+[download] ok   1725964688_9_genitourinary_tuberculosis_16032022.pdf (314 KB)
+[download] ok   1725964687_10_intraocular_tuberculosis_15032022.pdf (377 KB)
+[download] ok   1725964685_1_microbiological_18032022.pdf (397 KB)
+[download] ok   1725964689_3_eptb-musculoskeletal_18032022.pdf (399 KB)
+[download] ok   1725964686_2_ntep_18032022.pdf (305 KB)
+[download] ok   1725964684_1_paediatric_abdominal_tb.pdf (2005 KB)
+[download] ok   1725952335_psychiatry_alcohol_use_disorders.pdf (1250 KB)
+[download] ok   1725964682_3_paediatric_ln_tb.pdf (1251 KB)
+[download] ok   1725964684_2_paediatric_intrathoracis_tb.pdf (1426 KB)
+[download] ok   1725964681_4_paediatric_osteoarticular_tb.pdf (1016 KB)
+[download] ok   1725964689_4_pericardial_tb_15032022.pdf (327 KB)
+[download] ok   1725964689_5_plural_tb_18032022.pdf (398 KB)
+[download] ok   1768800257_acuteurinaryretentioninmen3.pdf (267 KB)
+[download] ok   1768800256_grosshaematuria-2.pdf (281 KB)
+[download] ok   1725964680_5_paediatric_tubercular_meningitis.pdf (1082 KB)
+[download] ok   1765885318_maleinfertility2.pdf (318 KB)
+[download] ok   1768800255_scrotalswelling3.pdf (264 KB)
+[download] ok   1768800256_renalanduretericstones3.pdf (698 KB)
+[download] ok   1725964688_7_skin_tuberculosis_18032022.pdf (469 KB)
+downloaded/verified 160 PDFs; failed: []
+[exit 0]
+$ python -m stwkg.cli build
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+{
+ "nodes": 27693,
+ "relationships": 52566,
+ "nodes_by_label": {
+  "ICD10Code": 12575,
+  "Statement": 11843,
+  "Section": 1658,
+  "DosageRegimen": 540,
+  "Drug": 299,
+  "Guideline": 160,
+  "SourceDocument": 160,
+  "Condition": 158,
+  "ClinicalFeature": 75,
+  "Investigation": 74,
+  "AdverseEffect": 60,
+  "Procedure": 53,
+  "Specialty": 25,
+  "Population": 8,
+  "CareLevel": 5
+ },
+ "statement_sublabels": {
+  "TreatmentStep": 2905,
+  "PresentationStep": 1990,
+  "DiagnosticStep": 998,
+  "ReferralCriterion": 969,
+  "DosageInstruction": 352,
+  "RedFlag": 279
+ },
+ "relationships_by_type": {
+  "ICD_PARENT": 12544,
+  "HAS_STATEMENT": 11843,
+  "NEXT": 11683,
+  "MENTIONS": 7852,
+  "HAS_SECTION": 1658,
+  "AT_CARE_LEVEL": 1658,
+  "TREATED_WITH": 928,
+  "APPLIES_TO": 795,
+  "DIAGNOSED_BY": 643,
+  "PRESENTS_WITH": 642,
+  "SPECIFIES": 553,
+  "OF_DRUG": 540,
+  "RELATED_GUIDELINE": 514,
+  "HAS_GUIDELINE": 160,
+  "DERIVED_FROM": 160,
+  "ABOUT": 160,
+  "CODED_AS": 154,
+  "HAS_ADVERSE_EFFECT": 79
+ },
+ "entities_merged": 2,
+ "stw_derived_nodes": 15293,
+ "ontology_nodes": 12400,
+ "icd10_nodes": 12542,
+ "conditions_auto_coded": 24
+}
+[exit 0]
+$ python -m stwkg.cli stats --min-nodes 14000
+{
+ "nodes": 27693,
+ "relationships": 52566,
+ "nodes_by_label": {
+  "ICD10Code": 12575,
+  "Statement": 11843,
+  "Section": 1658,
+  "DosageRegimen": 540,
+  "Drug": 299,
+  "Guideline": 160,
+  "SourceDocument": 160,
+  "Condition": 158,
+  "ClinicalFeature": 75,
+  "Investigation": 74,
+  "AdverseEffect": 60,
+  "Procedure": 53,
+  "Specialty": 25,
+  "Population": 8,
+  "CareLevel": 5
+ },
+ "statement_sublabels": {
+  "TreatmentStep": 2905,
+  "PresentationStep": 1990,
+  "DiagnosticStep": 998,
+  "ReferralCriterion": 969,
+  "DosageInstruction": 352,
+  "RedFlag": 279
+ },
+ "relationships_by_type": {
+  "ICD_PARENT": 12544,
+  "HAS_STATEMENT": 11843,
+  "NEXT": 11683,
+  "MENTIONS": 7852,
+  "HAS_SECTION": 1658,
+  "AT_CARE_LEVEL": 1658,
+  "TREATED_WITH": 928,
+  "APPLIES_TO": 795,
+  "DIAGNOSED_BY": 643,
+  "PRESENTS_WITH": 642,
+  "SPECIFIES": 553,
+  "OF_DRUG": 540,
+  "RELATED_GUIDELINE": 514,
+  "HAS_GUIDELINE": 160,
+  "DERIVED_FROM": 160,
+  "ABOUT": 160,
+  "CODED_AS": 154,
+  "HAS_ADVERSE_EFFECT": 79
+ }
+}
+[exit 0]

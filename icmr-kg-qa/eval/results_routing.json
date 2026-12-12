@@ -1,0 +1,179 @@
+{
+ "n": 59,
+ "hit@1": 0.814,
+ "hit@3": 0.864,
+ "mrr": 0.833,
+ "abstain_correct": "0/0",
+ "answer_contains_fact": null,
+ "grounded_rate": 1.0,
+ "latency_ms_p50": 2.7,
+ "latency_ms_p95": 4.0,
+ "failures": [
+  {
+   "q": "BP 190/120 with chest pain and headache - hypertensive emergency management",
+   "expected": [
+    "cardiology-hypertension-in-adults"
+   ],
+   "routed": [
+    "neurology-headache"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Child with fever, rash, bleeding gums and falling platelet count",
+   "expected": [
+    "paediatrics-dengue-fever"
+   ],
+   "routed": [
+    "paediatrics-fever-in-children"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Blood sugar 30 mg/dl in a newborn baby",
+   "expected": [
+    "neonatology-neonatal-hypoglycemia"
+   ],
+   "routed": [
+    "endocrinology-diabetes-mellitus-type-2",
+    "neonatology-sepsis-neonates"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "How to keep a low birth weight baby warm, kangaroo mother care",
+   "expected": [
+    "neonatology-thermal-care-newborn"
+   ],
+   "routed": [
+    "neonatology-neonatal-emergency-triage",
+    "neonatology-neonatal-transport",
+    "neonatology-thermal-care-newborn"
+   ],
+   "rank": 3,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Serum sodium 118 with confusion - correction rate",
+   "expected": [
+    "endocrinology-approach-to-hyponatremia"
+   ],
+   "routed": [
+    "paediatric-cardiology-kawasaki-disease",
+    "endocrinology-diabetic-ketoacidosis",
+    "nephrology-acute-kidney-injury"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Raised intraocular pressure, timolol drops",
+   "expected": [
+    "ophthalmology-glaucoma"
+   ],
+   "routed": [
+    "ophthalmology-cataract",
+    "tuberculosis-intraocular-tuberculosis",
+    "ophthalmology-glaucoma"
+   ],
+   "rank": 3,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Child with elbow injury after fall on outstretched hand",
+   "expected": [
+    "orthopaedics-supracondylar-fracture"
+   ],
+   "routed": [
+    "orthopaedics-fracture-distal-end-radius"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "ATT regimen for drug sensitive pulmonary TB",
+   "expected": [
+    "tuberculosis-ntep-treatment-regimens",
+    "tuberculosis-pulmonary-and-extrapulmonary-tuberculosis"
+   ],
+   "routed": [
+    "tuberculosis-antitubercular-therapy-induced-hepatitis",
+    "tuberculosis-ntep-treatment-regimens",
+    "tuberculosis-paediatric-abdominal-tb"
+   ],
+   "rank": 2,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Jaundice after starting anti TB drugs - reintroduction",
+   "expected": [
+    "tuberculosis-antitubercular-therapy-induced-hepatitis"
+   ],
+   "routed": [
+    "gastroenterology-jaundice"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Fever, rash, red eyes and strawberry tongue in a 2 year old for 6 days",
+   "expected": [
+    "paediatric-cardiology-kawasaki-disease"
+   ],
+   "routed": [
+    "paediatrics-fever-in-children"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  },
+  {
+   "q": "Elderly man unable to pass urine since morning",
+   "expected": [
+    "urology-acute-urinary-retention-in-men"
+   ],
+   "routed": [
+    "orthopaedics-fracture-neck-of-femur",
+    "obstetrics-gynaecology-antenatal-management-of-normal-pregnancy",
+    "neurology-acute-paralysis"
+   ],
+   "rank": null,
+   "abstained": false,
+   "answer_ok": null,
+   "grounded": true,
+   "mode": "extractive"
+  }
+ ]
+}

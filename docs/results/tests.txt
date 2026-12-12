@@ -1,0 +1,25 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- <repo>\icmr-kg-qa\.venv\Scripts\python.exe
+rootdir: c:\Users\linge\Downloads\icmr-kg-qa\icmr-kg-qa
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 16 items
+
+tests/test_pipeline.py::test_catalog_unique_ids PASSED                   [  6%]
+tests/test_pipeline.py::test_care_level_is_sticky_and_referral_unit_is_not_referral_section PASSED [ 12%]
+tests/test_pipeline.py::test_dosage_extraction PASSED                    [ 18%]
+tests/test_pipeline.py::test_volume_not_a_dose PASSED                    [ 25%]
+tests/test_pipeline.py::test_graph_schema PASSED                         [ 31%]
+tests/test_pipeline.py::test_routing[dose of levetiracetam in status epilepticus-neurology-epilepsy] PASSED [ 37%]
+tests/test_pipeline.py::test_routing[petit mal management-neurology-epilepsy] PASSED [ 43%]
+tests/test_pipeline.py::test_routing[child with fever, bleeding gums and low platelets-paediatrics-dengue-fever] PASSED [ 50%]
+tests/test_pipeline.py::test_routing[first line antihypertensive-cardiology-hypertension] PASSED [ 56%]
+tests/test_pipeline.py::test_routing[uterotonic for bleeding after delivery-obg-postpartum-haemorrhage] PASSED [ 62%]
+tests/test_pipeline.py::test_routing[insulin infusion in DKA-endocrinology-diabetic-ketoacidosis] PASSED [ 68%]
+tests/test_pipeline.py::test_abstains_out_of_scope PASSED                [ 75%]
+tests/test_pipeline.py::test_care_level_filter PASSED                    [ 81%]
+tests/test_pipeline.py::test_verifier_rejects_hallucinated_dose PASSED   [ 87%]
+tests/test_pipeline.py::test_llm_answer_accepted_when_grounded PASSED    [ 93%]
+tests/test_pipeline.py::test_llm_hallucinated_dose_falls_back_to_extractive PASSED [100%]
+
+============================= 16 passed in 1.36s ==============================
