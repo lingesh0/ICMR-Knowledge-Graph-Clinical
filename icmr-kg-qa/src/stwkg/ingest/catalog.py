@@ -252,11 +252,11 @@ def build_catalog(live: bool = False) -> list[CatalogEntry]:
             best[e.id] = e
     out = sorted(best.values(), key=lambda e: (e.specialty, e.id))
     settings.catalog_file.parent.mkdir(parents=True, exist_ok=True)
-    settings.catalog_file.write_text(json.dumps([asdict(e) for e in out], indent=1))
+    settings.catalog_file.write_text(json.dumps([asdict(e) for e in out], indent=1), encoding="utf-8")
     return out
 
 
 def load_catalog() -> list[CatalogEntry]:
     if not settings.catalog_file.exists():
         return build_catalog()
-    return [CatalogEntry(**d) for d in json.loads(settings.catalog_file.read_text())]
+    return [CatalogEntry(**d) for d in json.loads(settings.catalog_file.read_text(encoding="utf-8"))]

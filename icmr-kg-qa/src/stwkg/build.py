@@ -45,8 +45,8 @@ def parse_corpus(raw_dir: Path | None = None, use_llm: bool | None = None) -> li
             if use_llm:
                 from .extract.llm_extract import llm_enrich
                 doc = llm_enrich(doc)
-            (out_dir / f"{doc.id}.md").write_text(parsed.markdown)
-            (out_dir / f"{doc.id}.json").write_text(doc.model_dump_json(indent=1))
+            (out_dir / f"{doc.id}.md").write_text(parsed.markdown, encoding="utf-8")
+            (out_dir / f"{doc.id}.json").write_text(doc.model_dump_json(indent=1), encoding="utf-8")
             n = sum(1 for _ in doc.statements())
             report.append({"id": doc.id, "pages": parsed.pages, "ocr_pages": parsed.ocr_pages,
                            "sections": len(doc.sections), "statements": n, "icd10": doc.icd10,
@@ -55,7 +55,7 @@ def parse_corpus(raw_dir: Path | None = None, use_llm: bool | None = None) -> li
         except Exception as exc:
             report.append({"id": e.id, "error": repr(exc)})
             print(f"[parse] FAIL {e.filename}: {exc}")
-    (settings.processed_dir / "parse_report.json").write_text(json.dumps(report, indent=1))
+    (settings.processed_dir / "parse_report.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     return docs
 
 
@@ -65,14 +65,14 @@ def parse_markdown_dir(md_dir: Path, specialty_from_name: bool = True) -> list[G
     for p in sorted(md_dir.glob("*.md")):
         spec, _, rest = p.stem.partition("_")
         title = rest.replace("_", " ").title() if specialty_from_name else p.stem
-        doc = structure(p.read_text(), gid=re.sub(r"[^a-z0-9]+", "-", p.stem.lower()), title=title,
+        doc = structure(p.read_text(encoding="utf-8"), gid=re.sub(r"[^a-z0-9]+", "-", p.stem.lower()), title=title,
                         specialty=spec.title(), source_url=f"file://{p.name}")
         docs.append(enrich(doc))
     return docs
 
 
 def load_docs() -> list[GuidelineDoc]:
-    return [GuidelineDoc.model_validate_json(p.read_text())
+    return [GuidelineDoc.model_validate_json(p.read_text(encoding="utf-8"))
             for p in sorted((settings.processed_dir / "docs").glob("*.json"))]
 
 
@@ -92,5 +92,5 @@ def build_graph(docs: list[GuidelineDoc], backend: str | None = None, wipe: bool
     store.upsert_edges(edges)
     store.save()
     stats = store.stats() | info
-    (settings.processed_dir / "graph_stats.json").write_text(json.dumps(stats, indent=1))
+    (settings.processed_dir / "graph_stats.json").write_text(json.dumps(stats, indent=1), encoding="utf-8")
     return store, stats

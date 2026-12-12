@@ -54,13 +54,13 @@ async def download_all(entries: list[CatalogEntry], out: Path | None = None) -> 
     out = out or settings.raw_dir
     out.mkdir(parents=True, exist_ok=True)
     mpath = out / MANIFEST
-    manifest = json.loads(mpath.read_text()) if mpath.exists() else {}
+    manifest = json.loads(mpath.read_text(encoding="utf-8")) if mpath.exists() else {}
     manifest.pop("_failed", None)
     sem = asyncio.Semaphore(settings.download_concurrency)
     headers = {"User-Agent": "Mozilla/5.0 (stwkg research pipeline)"}
     async with httpx.AsyncClient(timeout=settings.http_timeout_s, follow_redirects=True, headers=headers) as c:
         await asyncio.gather(*[_fetch(c, e, out, sem, manifest) for e in entries])
-    mpath.write_text(json.dumps(manifest, indent=1))
+    mpath.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     return manifest
 
 

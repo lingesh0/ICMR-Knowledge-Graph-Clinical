@@ -44,14 +44,14 @@ def llm_enrich(doc: GuidelineDoc, client: LLMClient | None = None) -> GuidelineD
         key = hashlib.sha1(f"{PROMPT_VERSION}|{client.model}|{body}".encode()).hexdigest()
         cp = cache / f"{key}.json"
         if cp.exists():
-            data = json.loads(cp.read_text())
+            data = json.loads(cp.read_text(encoding="utf-8"))
         else:
             try:
                 data = client.chat_json([{"role": "user", "content": PROMPT + body}])
             except Exception as exc:
                 print(f"[llm-extract] {doc.id}/{sec.id}: {exc}")
                 continue
-            cp.write_text(json.dumps(data))
+            cp.write_text(json.dumps(data), encoding="utf-8")
         for item in data.get("items", []):
             n = item.get("n")
             if not isinstance(n, int) or not 0 <= n < len(sts):

@@ -27,7 +27,7 @@ from stwkg.qa.pipeline import QAPipeline  # noqa: E402
 def run(path: Path, use_llm: bool) -> dict:
     qa = QAPipeline()
     rows, lat = [], []
-    for line in path.read_text().splitlines():
+    for line in path.read_text(encoding="utf-8").splitlines():
         if not line.strip():
             continue
         item = json.loads(line)
@@ -69,7 +69,7 @@ if __name__ == "__main__":
     path = ROOT / "eval" / ("fixture_questions.jsonl" if a.set == "fixture" else "routing_questions.jsonl")
     rep = run(path, a.llm)
     out = ROOT / "eval" / f"results_{a.set}.json"
-    out.write_text(json.dumps(rep, indent=1))
+    out.write_text(json.dumps(rep, indent=1), encoding="utf-8")
     print(json.dumps({k: v for k, v in rep.items() if k != "failures"}, indent=1))
     for f in rep["failures"]:
         print("FAIL:", f)

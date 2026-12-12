@@ -54,5 +54,5 @@ def render(md: str, path: Path):
 
 
 for p in sorted(SRC.glob("*.md")):
-    render(p.read_text(), OUT / (p.stem + ".pdf"))
+    render(p.read_text(encoding="utf-8"), OUT / (p.stem + ".pdf"))
     print("wrote", OUT / (p.stem + ".pdf"))
