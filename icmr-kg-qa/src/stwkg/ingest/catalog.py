@@ -6,7 +6,8 @@ Two sources of truth, merged:
 2. LIVE  - `discover()` re-scrapes the listing page so newly published / updated STWs are picked up.
 
 Bundles ("*_all.pdf", volume compilations, manuals) are excluded: they duplicate the
-individual workflows and would create duplicate guidelines in the graph.
+individual workflows and would create duplicate guidelines in the graph. This includes
+"icmr_stw_ptb_eptb.pdf", a 32-page tuberculosis compilation whose filename carries no "_all" marker.
 """
 from __future__ import annotations
 
@@ -63,7 +64,6 @@ SEED: dict[str, list[str]] = {
         "1765885318_maleinfertility2.pdf", "1768800256_renalanduretericstones3.pdf",
         "1768800255_scrotalswelling3.pdf"],
     "Tuberculosis": [
-        "1733131854_icmr_stw_ptb_eptb.pdf",
         "1725964690_1_adult_abdominal_tb_18032022.pdf", "1725964690_2_adult_lymphadenopathy_18032022.pdf",
         "1725964689_3_eptb-musculoskeletal_18032022.pdf", "1725964689_4_pericardial_tb_15032022.pdf",
         "1725964689_5_plural_tb_18032022.pdf", "1725964688_6_adult_tbm_21032022.pdf",
@@ -131,7 +131,7 @@ SEED: dict[str, list[str]] = {
 }
 
 BUNDLE_PAT = re.compile(r"(_all|all\.pdf$|_vol_|vol\d|manual|compendium|_ent\.pdf$|/\d+_ent\.pdf|"
-                        r"nephrology\.pdf$|endocrinology\.pdf$|cardiologyall)", re.I)
+                        r"nephrology\.pdf$|endocrinology\.pdf$|cardiologyall|icmr_stw_ptb_eptb)", re.I)
 
 # keyword -> specialty, used to classify newly discovered PDFs
 SPECIALTY_HINTS = {
