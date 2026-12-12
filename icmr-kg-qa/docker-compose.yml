@@ -1,0 +1,51 @@
+# Full stack: Neo4j (graph DB) + ingestion job + API + UI
+#   docker compose up -d neo4j
+#   docker compose run --rm ingest          # download ~160 STW PDFs, parse, extract, load Neo4j
+#   docker compose up -d api ui             # http://localhost:8000/docs  and  http://localhost:8501
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    environment:
+      NEO4J_AUTH: neo4j/password123
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512M
+    ports: ["7474:7474", "7687:7687"]
+    volumes: [neo4j_data:/data]
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p password123 'RETURN 1' || exit 1"]
+      interval: 10s
+      retries: 20
+
+  ingest:
+    build: .
+    profiles: ["jobs"]
+    env_file: .env
+    environment:
+      STWKG_GRAPH_BACKEND: neo4j
+      STWKG_NEO4J_URI: bolt://neo4j:7687
+    volumes: [./data:/app/data]
+    depends_on: { neo4j: { condition: service_healthy } }
+    command: >
+      sh -c "python -m stwkg.cli catalog --live &&
+             python -m stwkg.cli download &&
+             python -m stwkg.cli build --backend neo4j --wipe &&
+             python -m stwkg.cli stats --min-nodes 14000"
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      STWKG_GRAPH_BACKEND: neo4j
+      STWKG_NEO4J_URI: bolt://neo4j:7687
+    ports: ["8000:8000"]
+    depends_on: { neo4j: { condition: service_healthy } }
+
+  ui:
+    build: .
+    environment: { STWKG_API_URL: "http://api:8000" }
+    ports: ["8501:8501"]
+    command: ["streamlit", "run", "src/stwkg/ui/app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+    depends_on: [api]
+
+volumes:
+  neo4j_data:

@@ -1,0 +1,59 @@
+{"q": "What is the dose of levetiracetam in status epilepticus?", "expected": ["neurology-epilepsy"]}
+{"q": "Patient had two unprovoked fits, which anti epileptic drug to start at PHC?", "expected": ["neurology-epilepsy"]}
+{"q": "Sudden weakness of one side of the body and slurred speech, what to do?", "expected": ["neurology-stroke", "interventional-radiology-image-guided-management-of-stroke"]}
+{"q": "Elderly with progressive memory loss, how to evaluate?", "expected": ["neurology-dementia"]}
+{"q": "Migraine prophylaxis drugs", "expected": ["neurology-headache"]}
+{"q": "First line antihypertensive drug at PHC", "expected": ["cardiology-hypertension-in-adults"]}
+{"q": "BP 190/120 with chest pain and headache - hypertensive emergency management", "expected": ["cardiology-hypertension-in-adults"]}
+{"q": "Heart rate 38 with syncope, management of complete heart block", "expected": ["cardiology-bradyarrhythmia"]}
+{"q": "Child with fever, rash, bleeding gums and falling platelet count", "expected": ["paediatrics-dengue-fever"]}
+{"q": "Fluid management in dengue shock in children", "expected": ["paediatrics-dengue-fever"]}
+{"q": "ORS and zinc dose for child with loose motions", "expected": ["paediatrics-diarrhea"]}
+{"q": "Child with fast breathing and chest indrawing - antibiotics?", "expected": ["paediatrics-severe-pneumonia"]}
+{"q": "Management of severe acute malnutrition with medical complications", "expected": ["paediatrics-severe-acute-malnutrition"]}
+{"q": "Child with fever and altered sensorium and seizures during monsoon - encephalitis workup", "expected": ["paediatrics-acute-encephalitis-syndrome"]}
+{"q": "Newborn yellow skin on day 3, when to start phototherapy?", "expected": ["neonatology-neonatal-jaundice"]}
+{"q": "Blood sugar 30 mg/dl in a newborn baby", "expected": ["neonatology-neonatal-hypoglycemia"]}
+{"q": "Antibiotics for neonatal sepsis", "expected": ["neonatology-sepsis-neonates"]}
+{"q": "How to keep a low birth weight baby warm, kangaroo mother care", "expected": ["neonatology-thermal-care-newborn"]}
+{"q": "Uterotonic drugs for bleeding after delivery", "expected": ["obstetrics-gynaecology-postpartum-haemorrhage"]}
+{"q": "How many antenatal visits and which tests in normal pregnancy?", "expected": ["obstetrics-gynaecology-antenatal-management-of-normal-pregnancy"]}
+{"q": "Heavy menstrual bleeding in a 40 year old woman, medical treatment", "expected": ["obstetrics-gynaecology-heavy-menstrual-bleeding"]}
+{"q": "Inhaler step up therapy for asthma", "expected": ["pulmonology-asthma"]}
+{"q": "COPD acute exacerbation management with nebulization", "expected": ["pulmonology-chronic-obstructive-pulmonary-disease"]}
+{"q": "Type 2 diabetes - when to add second drug after metformin?", "expected": ["endocrinology-diabetes-mellitus-type-2"]}
+{"q": "Insulin infusion and fluids in DKA", "expected": ["endocrinology-diabetic-ketoacidosis"]}
+{"q": "Levothyroxine dose for hypothyroidism", "expected": ["endocrinology-hypothyroidism"]}
+{"q": "Serum sodium 118 with confusion - correction rate", "expected": ["endocrinology-approach-to-hyponatremia"]}
+{"q": "Creatinine rising after diarrhoea and low urine output - acute kidney injury causes", "expected": ["nephrology-acute-kidney-injury"]}
+{"q": "Burning micturition and fever in a woman - antibiotic for UTI", "expected": ["nephrology-urinary-tract-infection"]}
+{"q": "Indications to start haemodialysis", "expected": ["nephrology-haemodialysis", "nephrology-chronic-kidney-disease", "nephrology-acute-kidney-injury"]}
+{"q": "Low mood, loss of interest and suicidal thoughts - treatment at PHC", "expected": ["psychiatry-depression"]}
+{"q": "Alcohol withdrawal - chlordiazepoxide dose", "expected": ["psychiatry-alcohol-use-disorders"]}
+{"q": "Hearing voices and suspiciousness - antipsychotic", "expected": ["psychiatry-psychosis"]}
+{"q": "Nose bleeding not stopping, anterior nasal packing", "expected": ["ent-epistaxis"]}
+{"q": "Chronic ear discharge in a child", "expected": ["ent-otorrhoea"]}
+{"q": "Sore throat with tonsillar exudate - penicillin?", "expected": ["ent-pharyngitis-and-sore-throat"]}
+{"q": "Itching worse at night in whole family, permethrin application", "expected": ["dermatology-scabies"]}
+{"q": "Ringworm treatment terbinafine", "expected": ["dermatology-dermatophytoses"]}
+{"q": "Chickenpox in adult - acyclovir dose", "expected": ["dermatology-varicella-and-herpes-zoster"]}
+{"q": "Vomiting blood in a cirrhotic, variceal bleed management", "expected": ["gastroenterology-gastrointestinal-bleed-part-a", "gastroenterology-gastrointestinal-bleed-part-b", "gastroenterology-liver-failure"]}
+{"q": "Right iliac fossa pain with fever, suspected appendicitis", "expected": ["general-surgery-appendicitis"]}
+{"q": "Diabetic patient with foot ulcer and pus", "expected": ["general-surgery-diabetic-foot"]}
+{"q": "Painful sickle cell crisis management and hydroxyurea", "expected": ["haematology-sickle-cell-disease"]}
+{"q": "When to refer for cataract surgery", "expected": ["ophthalmology-cataract"]}
+{"q": "Raised intraocular pressure, timolol drops", "expected": ["ophthalmology-glaucoma"]}
+{"q": "Elderly woman fell, hip pain, cannot walk - fracture neck of femur", "expected": ["orthopaedics-fracture-neck-of-femur", "orthopaedics-intertrochanteric-femoral-fractures"]}
+{"q": "Low back pain red flags", "expected": ["orthopaedics-low-back-pain"]}
+{"q": "Child with elbow injury after fall on outstretched hand", "expected": ["orthopaedics-supracondylar-fracture"]}
+{"q": "Unconscious after road accident, GCS 8 - head injury management", "expected": ["neurosurgery-head-injury"]}
+{"q": "ATT regimen for drug sensitive pulmonary TB", "expected": ["tuberculosis-ntep-treatment-regimens", "tuberculosis-pulmonary-and-extrapulmonary-tuberculosis"]}
+{"q": "Jaundice after starting anti TB drugs - reintroduction", "expected": ["tuberculosis-antitubercular-therapy-induced-hepatitis"]}
+{"q": "Lymphocytic exudative pleural effusion with high ADA", "expected": ["tuberculosis-pleural-tuberculosis"]}
+{"q": "Fever, rash, red eyes and strawberry tongue in a 2 year old for 6 days", "expected": ["paediatric-cardiology-kawasaki-disease"]}
+{"q": "Secondary prophylaxis with benzathine penicillin after rheumatic fever", "expected": ["paediatric-cardiology-acute-rheumatic-fever"]}
+{"q": "Breast lump in a 45 year old woman - triple assessment", "expected": ["oncology-breast-cancer"]}
+{"q": "Kidney stone with colic, tamsulosin", "expected": ["urology-renal-and-ureteric-stones"]}
+{"q": "Elderly man unable to pass urine since morning", "expected": ["urology-acute-urinary-retention-in-men"]}
+{"q": "Undescended testis - age for orchidopexy", "expected": ["paediatric-surgery-undescended-testis"]}
+{"q": "G40.3 treatment", "expected": ["neurology-epilepsy"]}

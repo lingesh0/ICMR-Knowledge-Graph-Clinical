@@ -1,0 +1,20 @@
+{"q": "What is the dose of levetiracetam in status epilepticus?", "expected": ["neurology-epilepsy"], "must_contain": ["20-30 mg/kg"]}
+{"q": "Red flag signs in epilepsy", "expected": ["neurology-epilepsy"], "must_contain": ["Altered sensorium"]}
+{"q": "Which antiepileptic should be avoided in women of child bearing age?", "expected": ["neurology-epilepsy"], "must_contain": ["Valproate"]}
+{"q": "petit mal management", "expected": ["neurology-epilepsy"]}
+{"q": "Child with fever, abdominal pain, bleeding gums and falling platelets - what to do at PHC?", "expected": ["paediatrics-dengue-fever"], "must_contain": ["Paracetamol"]}
+{"q": "IV fluid rate for dengue with warning signs", "expected": ["paediatrics-dengue-fever"], "must_contain": ["5-7 ml/kg/hr"]}
+{"q": "When to give platelet transfusion in dengue?", "expected": ["paediatrics-dengue-fever"], "must_contain": ["10000"]}
+{"q": "First line antihypertensive at PHC", "expected": ["cardiology-hypertension"], "must_contain": ["Amlodipine 5 mg"]}
+{"q": "investigations for high BP", "expected": ["cardiology-hypertension"], "must_contain": ["ECG"]}
+{"q": "Hypertensive emergency drug at district hospital", "expected": ["cardiology-hypertension"], "must_contain": ["Labetalol"]}
+{"q": "Woman bleeding heavily after delivery - uterotonics and doses", "expected": ["obg-postpartum-haemorrhage"], "must_contain": ["Oxytocin"]}
+{"q": "Tranexamic acid dose in PPH", "expected": ["obg-postpartum-haemorrhage"], "must_contain": ["1 g IV"]}
+{"q": "carboprost dose", "expected": ["obg-postpartum-haemorrhage"], "must_contain": ["250 mcg"]}
+{"q": "nebulised salbutamol dose for acute asthma attack", "expected": ["pulmonology-asthma"], "must_contain": ["2.5-5 mg"]}
+{"q": "When to refer an asthma exacerbation?", "expected": ["pulmonology-asthma"], "must_contain": ["1 hour"]}
+{"q": "insulin infusion rate in DKA", "expected": ["endocrinology-diabetic-ketoacidosis"], "must_contain": ["0.1 unit/kg/hr"]}
+{"q": "Potassium replacement in diabetic ketoacidosis", "expected": ["endocrinology-diabetic-ketoacidosis"], "must_contain": ["20-30 mEq"]}
+{"q": "Diagnostic criteria for DKA", "expected": ["endocrinology-diabetic-ketoacidosis"], "must_contain": ["250 mg/dl"]}
+{"q": "child with wheeze and cough at night, controller inhaler", "expected": ["pulmonology-asthma"], "must_contain": ["Budesonide"]}
+{"q": "How do I treat a fractured femur?", "expected": [], "comment": "out of fixture scope: system should abstain"}

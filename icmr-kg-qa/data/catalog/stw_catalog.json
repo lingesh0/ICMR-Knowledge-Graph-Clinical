@@ -1,0 +1,1451 @@
+[
+ {
+  "id": "cardiology-bradyarrhythmia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf",
+  "filename": "1771492063_bradyarrthymia13_2_2.pdf",
+  "specialty": "Cardiology",
+  "title_hint": "Bradyarrhythmia",
+  "published": "2026-02-19",
+  "generic_title": false
+ },
+ {
+  "id": "cardiology-cardiology-1-1",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf",
+  "filename": "1768823343_cardiology_1-1.pdf",
+  "specialty": "Cardiology",
+  "title_hint": "Cardiology 1 1",
+  "published": "2026-01-19",
+  "generic_title": true
+ },
+ {
+  "id": "cardiology-cardiology-1-3",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823345_cardiology_1-3.pdf",
+  "filename": "1768823345_cardiology_1-3.pdf",
+  "specialty": "Cardiology",
+  "title_hint": "Cardiology 1 3",
+  "published": "2026-01-19",
+  "generic_title": true
+ },
+ {
+  "id": "cardiology-cardiology-1-4",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf",
+  "filename": "1768823342_cardiology_1-4.pdf",
+  "specialty": "Cardiology",
+  "title_hint": "Cardiology 1 4",
+  "published": "2026-01-19",
+  "generic_title": true
+ },
+ {
+  "id": "cardiology-cardiology-1-5",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+  "filename": "1768823342_cardiology_1-5.pdf",
+  "specialty": "Cardiology",
+  "title_hint": "Cardiology 1 5",
+  "published": "2026-01-19",
+  "generic_title": true
+ },
+ {
+  "id": "cardiology-cardiology-1-6",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-6.pdf",
+  "filename": "1768823342_cardiology_1-6.pdf",
+  "specialty": "Cardiology",
+  "title_hint": "Cardiology 1 6",
+  "published": "2026-01-19",
+  "generic_title": true
+ },
+ {
+  "id": "cardiology-hypertension-in-adults",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf",
+  "filename": "1778941063_hypertensioninadults_final.pdf",
+  "specialty": "Cardiology",
+  "title_hint": "Hypertension in Adults",
+  "published": "2026-05-16",
+  "generic_title": false
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-acute-aortic-syndrome",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643579_1_acute_aortic_syndrome.pdf",
+  "filename": "1726643579_1_acute_aortic_syndrome.pdf",
+  "specialty": "Cardiothoracic & Vascular Surgery",
+  "title_hint": "Acute Aortic Syndrome",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-acute-limb-ischemia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_2_acute_limb_ischemia.pdf",
+  "filename": "1726643577_2_acute_limb_ischemia.pdf",
+  "specialty": "Cardiothoracic & Vascular Surgery",
+  "title_hint": "Acute Limb Ischemia",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-chest-trauma",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643578_3_chest_trauma.pdf",
+  "filename": "1726643578_3_chest_trauma.pdf",
+  "specialty": "Cardiothoracic & Vascular Surgery",
+  "title_hint": "Chest Trauma",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-chronic-lower-limb-ischemia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_4_chronic_lower_limb_ischemia.pdf",
+  "filename": "1726643577_4_chronic_lower_limb_ischemia.pdf",
+  "specialty": "Cardiothoracic & Vascular Surgery",
+  "title_hint": "Chronic Lower Limb Ischemia",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "cardiothoracic-vascular-surgery-surgery-for-coronary-artery-disease",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_5_surgery_for_cad.pdf",
+  "filename": "1726643576_5_surgery_for_cad.pdf",
+  "specialty": "Cardiothoracic & Vascular Surgery",
+  "title_hint": "Surgery for Coronary Artery Disease",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-acne-and-rosacea",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_acne_roseacea.pdf",
+  "filename": "1725967368_acne_roseacea.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Acne and Rosacea",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-alopecia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_alopecia.pdf",
+  "filename": "1725967368_alopecia.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Alopecia",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-bacterial-skin-infections",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf",
+  "filename": "1725967368_bacterial_skin_infections.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Bacterial Skin Infections",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-cutaneous-adverse-drug-reactions-part-a",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_a.pdf",
+  "filename": "1725967367_cutaneous_part_a.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Cutaneous Adverse Drug Reactions Part A",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-cutaneous-adverse-drug-reactions-part-b",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_b.pdf",
+  "filename": "1725967367_cutaneous_part_b.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Cutaneous Adverse Drug Reactions Part B",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-dermatophytoses",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_dermatophytoses.pdf",
+  "filename": "1725967367_dermatophytoses.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Dermatophytoses",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-eczema",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_eczema.pdf",
+  "filename": "1725967367_eczema.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Eczema",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-immunobullous",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf",
+  "filename": "1725967366_immunobullous.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Immunobullous",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-psoriasis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf",
+  "filename": "1725967366_psoriasis.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Psoriasis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-rational-use-of-topical-medications",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_rational_use_of_topical_medications.pdf",
+  "filename": "1725967365_rational_use_of_topical_medications.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Rational Use Of Topical Medications",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-scabies",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_scabies.pdf",
+  "filename": "1725967365_scabies.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Scabies",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-urticaria-and-angioedema",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf",
+  "filename": "1725967365_urticaria_and_angioedema.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Urticaria And Angioedema",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-varicella-and-herpes-zoster",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf",
+  "filename": "1725967364_varicella__herpes_zoster.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Varicella and Herpes Zoster",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "dermatology-vitiligo",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967363_vitiligo.pdf",
+  "filename": "1725967363_vitiligo.pdf",
+  "specialty": "Dermatology",
+  "title_hint": "Vitiligo",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "ent-acute-rhinosinusitis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952292_ent_acute_rhinosinusitis.pdf",
+  "filename": "1725952292_ent_acute_rhinosinusitis.pdf",
+  "specialty": "ENT",
+  "title_hint": "Acute Rhinosinusitis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "ent-chronic-rhinosinusitis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf",
+  "filename": "1725952351_ent_chronic_rhinosinusitis.pdf",
+  "specialty": "ENT",
+  "title_hint": "Chronic Rhinosinusitis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "ent-epistaxis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_epistaxis.pdf",
+  "filename": "1725952351_ent_epistaxis.pdf",
+  "specialty": "ENT",
+  "title_hint": "Epistaxis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "ent-hearing-impairment",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf",
+  "filename": "1725952350_ent_hearing_impairment.pdf",
+  "specialty": "ENT",
+  "title_hint": "Hearing Impairment",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "ent-neck-space-infection",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_neck_space_infection.pdf",
+  "filename": "1725952350_ent_neck_space_infection.pdf",
+  "specialty": "ENT",
+  "title_hint": "Neck Space Infection",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "ent-otorrhoea",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf",
+  "filename": "1725952350_ent_otorrhoea.pdf",
+  "specialty": "ENT",
+  "title_hint": "Otorrhoea",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "ent-pharyngitis-and-sore-throat",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf",
+  "filename": "1725952349_ent_pharyngitis_and_sore_throat.pdf",
+  "specialty": "ENT",
+  "title_hint": "Pharyngitis And Sore Throat",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "endocrinology-approach-to-hyponatremia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_approach_to_hyponatremia.pdf",
+  "filename": "1726567243_approach_to_hyponatremia.pdf",
+  "specialty": "Endocrinology",
+  "title_hint": "Approach To Hyponatremia",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "endocrinology-diabetes-mellitus-type-1",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+  "filename": "1726567249_diabetes_mellitus_type_1.pdf",
+  "specialty": "Endocrinology",
+  "title_hint": "Diabetes Mellitus Type 1",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "endocrinology-diabetes-mellitus-type-2",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
+  "filename": "1726567245_diabetes_mellitus_type_2.pdf",
+  "specialty": "Endocrinology",
+  "title_hint": "Diabetes Mellitus Type 2",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "endocrinology-diabetic-ketoacidosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf",
+  "filename": "1726567244_diabetic_ketoacidosis.pdf",
+  "specialty": "Endocrinology",
+  "title_hint": "Diabetic Ketoacidosis",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "endocrinology-fragility-fractures",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_fragility_fractures.pdf",
+  "filename": "1726567244_fragility_fractures.pdf",
+  "specialty": "Endocrinology",
+  "title_hint": "Fragility Fractures",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "endocrinology-hypothyroidism",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf",
+  "filename": "1726567243_hypothyroidism.pdf",
+  "specialty": "Endocrinology",
+  "title_hint": "Hypothyroidism",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "gastroenterology-gastrointestinal-bleed-part-a",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf",
+  "filename": "1726567564_gastrointestinal_bleed_part_a.pdf",
+  "specialty": "Gastroenterology",
+  "title_hint": "Gastrointestinal Bleed Part A",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "gastroenterology-gastrointestinal-bleed-part-b",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_b.pdf",
+  "filename": "1726567564_gastrointestinal_bleed_part_b.pdf",
+  "specialty": "Gastroenterology",
+  "title_hint": "Gastrointestinal Bleed Part B",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "gastroenterology-jaundice",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_jaundice.pdf",
+  "filename": "1726567564_jaundice.pdf",
+  "specialty": "Gastroenterology",
+  "title_hint": "Jaundice",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "gastroenterology-liver-failure",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567562_liver_failure.pdf",
+  "filename": "1726567562_liver_failure.pdf",
+  "specialty": "Gastroenterology",
+  "title_hint": "Liver Failure",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "general-surgery-appendicitis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_appendicitis.pdf",
+  "filename": "1726567743_appendicitis.pdf",
+  "specialty": "General Surgery",
+  "title_hint": "Appendicitis",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "general-surgery-common-bile-duct-stone",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_common_bile_duct_stone.pdf",
+  "filename": "1726567743_common_bile_duct_stone.pdf",
+  "specialty": "General Surgery",
+  "title_hint": "Common Bile Duct Stone",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "general-surgery-diabetic-foot",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_diabetic_foot.pdf",
+  "filename": "1726567742_diabetic_foot.pdf",
+  "specialty": "General Surgery",
+  "title_hint": "Diabetic Foot",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "general-surgery-gall-stone-disease",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_gall_stone_disease.pdf",
+  "filename": "1726567742_gall_stone_disease.pdf",
+  "specialty": "General Surgery",
+  "title_hint": "Gall Stone Disease",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "general-surgery-ventral-hernia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567741_ventral_hernia.pdf",
+  "filename": "1726567741_ventral_hernia.pdf",
+  "specialty": "General Surgery",
+  "title_hint": "Ventral Hernia",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "haematology-sickle-cell-disease",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568229_sickle_cell_disease.pdf",
+  "filename": "1726568229_sickle_cell_disease.pdf",
+  "specialty": "Haematology",
+  "title_hint": "Sickle Cell Disease",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "infertility-female-infertility",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568410_female_infertility.pdf",
+  "filename": "1726568410_female_infertility.pdf",
+  "specialty": "Infertility",
+  "title_hint": "Female Infertility",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf",
+  "filename": "1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf",
+  "specialty": "Interventional Radiology",
+  "title_hint": "Image Guided Drainage Of Intra Abdominal Abscess",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-haemoptysis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_2_image_guided_management_of_haemoptysis.pdf",
+  "filename": "1726644027_2_image_guided_management_of_haemoptysis.pdf",
+  "specialty": "Interventional Radiology",
+  "title_hint": "Image Guided Management Of Haemoptysis",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-obstructive-jaundice",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644019_4_image_guided_management_of_obstructive_jaundice.pdf",
+  "filename": "1726644019_4_image_guided_management_of_obstructive_jaundice.pdf",
+  "specialty": "Interventional Radiology",
+  "title_hint": "Image Guided Management Of Obstructive Jaundice",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-stroke",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644021_5_image_guided_management_of_stroke.pdf",
+  "filename": "1726644021_5_image_guided_management_of_stroke.pdf",
+  "specialty": "Interventional Radiology",
+  "title_hint": "Image Guided Management Of Stroke",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-vaginal-bleeding",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644012_6_image_guided_management_of_vaginal_bleeding.pdf",
+  "filename": "1726644012_6_image_guided_management_of_vaginal_bleeding.pdf",
+  "specialty": "Interventional Radiology",
+  "title_hint": "Image Guided Management Of Vaginal Bleeding",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "interventional-radiology-image-guided-management-of-varicose-veins",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644017_7_image_guided_management_of_varicose_veins.pdf",
+  "filename": "1726644017_7_image_guided_management_of_varicose_veins.pdf",
+  "specialty": "Interventional Radiology",
+  "title_hint": "Image Guided Management Of Varicose Veins",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "interventional-radiology-therapies-for-primary-liver-tumors",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_3_therapies_for_primary_liver_tumors.pdf",
+  "filename": "1726644027_3_therapies_for_primary_liver_tumors.pdf",
+  "specialty": "Interventional Radiology",
+  "title_hint": "Therapies For Primary Liver Tumors",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-feeds-fluids-in-neonates",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568622_feeds_fluids_in_neonates.pdf",
+  "filename": "1726568622_feeds_fluids_in_neonates.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Feeds Fluids In Neonates",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-neonatal-emergency-triage",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_emergency_triage.pdf",
+  "filename": "1726568620_neonatal_emergency_triage.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Neonatal Emergency Triage",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-neonatal-hypoglycemia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_hypoglycemia.pdf",
+  "filename": "1726568620_neonatal_hypoglycemia.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Neonatal Hypoglycemia",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-neonatal-jaundice",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf",
+  "filename": "1726568620_neonatal_jaundice.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Neonatal Jaundice",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-neonatal-seizures",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+  "filename": "1726568620_neonatal_seizures.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Neonatal Seizures",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-neonatal-transport",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_neonatal_transport.pdf",
+  "filename": "1726568619_neonatal_transport.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Neonatal Transport",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-post-asphyxial-management-of-newborn",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_post_asphyxial.pdf",
+  "filename": "1726568619_post_asphyxial.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Post-Asphyxial Management of Newborn",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-respiratory-distress-in-newborn",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_respiratory_distress.pdf",
+  "filename": "1726568619_respiratory_distress.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Respiratory Distress in Newborn",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-sepsis-neonates",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+  "filename": "1726568618_sepsis_neonates.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Sepsis Neonates",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "neonatology-thermal-care-newborn",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568617_thermal_care_newborn.pdf",
+  "filename": "1726568617_thermal_care_newborn.pdf",
+  "specialty": "Neonatology",
+  "title_hint": "Thermal Care Newborn",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "nephrology-acute-kidney-injury",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf",
+  "filename": "1784807239_acutekidneyinjury-updated.pdf",
+  "specialty": "Nephrology",
+  "title_hint": "Acute Kidney Injury",
+  "published": "2026-07-23",
+  "generic_title": false
+ },
+ {
+  "id": "nephrology-chronic-kidney-disease",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf",
+  "filename": "1784807344_chronickidneydisease-updated.pdf",
+  "specialty": "Nephrology",
+  "title_hint": "Chronic Kidney Disease",
+  "published": "2026-07-23",
+  "generic_title": false
+ },
+ {
+  "id": "nephrology-glomerular-diseases",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf",
+  "filename": "1784807344_glomerulardiseases-updated.pdf",
+  "specialty": "Nephrology",
+  "title_hint": "Glomerular Diseases",
+  "published": "2026-07-23",
+  "generic_title": false
+ },
+ {
+  "id": "nephrology-haemodialysis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf",
+  "filename": "1784807343_hemodialysis-new2.pdf",
+  "specialty": "Nephrology",
+  "title_hint": "Haemodialysis",
+  "published": "2026-07-23",
+  "generic_title": false
+ },
+ {
+  "id": "nephrology-peritoneal-dialysis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf",
+  "filename": "1784807341_peritonealdialysis-new1.pdf",
+  "specialty": "Nephrology",
+  "title_hint": "Peritoneal Dialysis",
+  "published": "2026-07-23",
+  "generic_title": false
+ },
+ {
+  "id": "nephrology-urinary-tract-infection",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf",
+  "filename": "1784807340_uti.pdf",
+  "specialty": "Nephrology",
+  "title_hint": "Urinary Tract Infection",
+  "published": "2026-07-23",
+  "generic_title": false
+ },
+ {
+  "id": "neurology-acute-paralysis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf",
+  "filename": "1725952346_neurology_acute_paralysis.pdf",
+  "specialty": "Neurology",
+  "title_hint": "Acute Paralysis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "neurology-dementia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf",
+  "filename": "1725952345_neurology_dementia.pdf",
+  "specialty": "Neurology",
+  "title_hint": "Dementia",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "neurology-epilepsy",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf",
+  "filename": "1725952345_neurology_epilepsy.pdf",
+  "specialty": "Neurology",
+  "title_hint": "Epilepsy",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "neurology-headache",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+  "filename": "1725952344_neurology_headache.pdf",
+  "specialty": "Neurology",
+  "title_hint": "Headache",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "neurology-neuroinfections",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf",
+  "filename": "1725952343_neurology_neuroinfections.pdf",
+  "specialty": "Neurology",
+  "title_hint": "Neuroinfections",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "neurology-stroke",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf",
+  "filename": "1725952342_neurology_stroke.pdf",
+  "specialty": "Neurology",
+  "title_hint": "Stroke",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "neurosurgery-brain-tumors",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_1_brain_tumors.pdf",
+  "filename": "1726645069_1_brain_tumors.pdf",
+  "specialty": "Neurosurgery",
+  "title_hint": "Brain Tumors",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "neurosurgery-head-injury",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_2_head_injury.pdf",
+  "filename": "1726645069_2_head_injury.pdf",
+  "specialty": "Neurosurgery",
+  "title_hint": "Head Injury",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "neurosurgery-spinal-injury",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645068_3_spinal_injury.pdf",
+  "filename": "1726645068_3_spinal_injury.pdf",
+  "specialty": "Neurosurgery",
+  "title_hint": "Spinal Injury",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "obstetrics-gynaecology-antenatal-management-of-normal-pregnancy",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf",
+  "filename": "1771568619_ante-natalmanagementofnormalpregnancy-7.pdf",
+  "specialty": "Obstetrics & Gynaecology",
+  "title_hint": "Antenatal Management of Normal Pregnancy",
+  "published": "2026-02-20",
+  "generic_title": false
+ },
+ {
+  "id": "obstetrics-gynaecology-dilatation-and-curettage",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf",
+  "filename": "1768382529_updateddc.pdf",
+  "specialty": "Obstetrics & Gynaecology",
+  "title_hint": "Dilatation and Curettage",
+  "published": "2026-01-14",
+  "generic_title": false
+ },
+ {
+  "id": "obstetrics-gynaecology-heavy-menstrual-bleeding",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf",
+  "filename": "1768382529_updatedheavymenstrualbleeding.pdf",
+  "specialty": "Obstetrics & Gynaecology",
+  "title_hint": "Heavy Menstrual Bleeding",
+  "published": "2026-01-14",
+  "generic_title": false
+ },
+ {
+  "id": "obstetrics-gynaecology-hysterectomy-for-benign-gynaecological-conditions",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+  "filename": "1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+  "specialty": "Obstetrics & Gynaecology",
+  "title_hint": "Hysterectomy for Benign Gynaecological Conditions",
+  "published": "2026-01-14",
+  "generic_title": false
+ },
+ {
+  "id": "obstetrics-gynaecology-postpartum-haemorrhage",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+  "filename": "1768382528_updatedpostpartumhaemorrhage.pdf",
+  "specialty": "Obstetrics & Gynaecology",
+  "title_hint": "Postpartum Haemorrhage",
+  "published": "2026-01-14",
+  "generic_title": false
+ },
+ {
+  "id": "obstetrics-gynaecology-uterine-fibroids-and-polyps",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf",
+  "filename": "1768382529_updateduterinefibroidsandpolyps.pdf",
+  "specialty": "Obstetrics & Gynaecology",
+  "title_hint": "Uterine Fibroids and Polyps",
+  "published": "2026-01-14",
+  "generic_title": false
+ },
+ {
+  "id": "oncology-breast-cancer",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf",
+  "filename": "1726568905_breast_cancer.pdf",
+  "specialty": "Oncology",
+  "title_hint": "Breast Cancer",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "oncology-lip-and-oral-cancer",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568903_lip_and_oral_cancer.pdf",
+  "filename": "1726568903_lip_and_oral_cancer.pdf",
+  "specialty": "Oncology",
+  "title_hint": "Lip And Oral Cancer",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "oncology-lung-cancer",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568902_lung_cancer.pdf",
+  "filename": "1726568902_lung_cancer.pdf",
+  "specialty": "Oncology",
+  "title_hint": "Lung Cancer",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "ophthalmology-cataract",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569103_cataract.pdf",
+  "filename": "1726569103_cataract.pdf",
+  "specialty": "Ophthalmology",
+  "title_hint": "Cataract",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "ophthalmology-diabetic-retinopathy",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf",
+  "filename": "1726569102_diabetic_retinopathy.pdf",
+  "specialty": "Ophthalmology",
+  "title_hint": "Diabetic Retinopathy",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "ophthalmology-glaucoma",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_glaucoma.pdf",
+  "filename": "1726569102_glaucoma.pdf",
+  "specialty": "Ophthalmology",
+  "title_hint": "Glaucoma",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-ankle-fractures",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_1_ankle_fractures.pdf",
+  "filename": "1726645316_1_ankle_fractures.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Ankle Fractures",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-distal-femur-fractures",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_2_distal_femur_fractures.pdf",
+  "filename": "1726645316_2_distal_femur_fractures.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Distal Femur Fractures",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-fracture-distal-end-radius",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_3_fracture_distal_end_radius.pdf",
+  "filename": "1726645316_3_fracture_distal_end_radius.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Fracture Distal End Radius",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-fracture-neck-of-femur",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_4_fracture_neck_of_femur.pdf",
+  "filename": "1726645315_4_fracture_neck_of_femur.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Fracture Neck Of Femur",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-hip-osteoarthritis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_5_hip_oa.pdf",
+  "filename": "1726645315_5_hip_oa.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Hip Osteoarthritis",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-intertrochanteric-femoral-fractures",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_6_intertrochanteric_femoral_fractures.pdf",
+  "filename": "1726645314_6_intertrochanteric_femoral_fractures.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Intertrochanteric Femoral Fractures",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-low-back-pain",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_7_low_back_pain.pdf",
+  "filename": "1726645314_7_low_back_pain.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Low Back Pain",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-neck-pain",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_8_neck_pain.pdf",
+  "filename": "1726645314_8_neck_pain.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Neck Pain",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-open-fracture",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf",
+  "filename": "1726645314_9_open_fracture.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Open Fracture",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-osteoarthritis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_10_osteoarthritis.pdf",
+  "filename": "1726645313_10_osteoarthritis.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Osteoarthritis",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-septic-arthritis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf",
+  "filename": "1728474671_septic.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Septic Arthritis",
+  "published": "2024-10-09",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-supracondylar-fracture",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474669_supracondylar_fracture.pdf",
+  "filename": "1728474669_supracondylar_fracture.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Supracondylar Fracture",
+  "published": "2024-10-09",
+  "generic_title": false
+ },
+ {
+  "id": "orthopaedics-tibial-plateau-fractures",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1742815718_tibialplateaufractures.pdf",
+  "filename": "1742815718_tibialplateaufractures.pdf",
+  "specialty": "Orthopaedics",
+  "title_hint": "Tibial Plateau Fractures",
+  "published": "2025-03-24",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-cardiology-acute-rheumatic-fever",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf",
+  "filename": "1726651147_1_acute_rheumatic_fever.pdf",
+  "specialty": "Paediatric Cardiology",
+  "title_hint": "Acute Rheumatic Fever",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-cardiology-critical-heart-disease-in-the-newborn",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_2_critical_heart_disease_in_the_newborn.pdf",
+  "filename": "1726651147_2_critical_heart_disease_in_the_newborn.pdf",
+  "specialty": "Paediatric Cardiology",
+  "title_hint": "Critical Heart Disease In The Newborn",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-cardiology-kawasaki-disease",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651146_4_kawasaki_disease_new.pdf",
+  "filename": "1726651146_4_kawasaki_disease_new.pdf",
+  "specialty": "Paediatric Cardiology",
+  "title_hint": "Kawasaki Disease",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-cardiology-left-to-right-shunt-lesions",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_5_left_to_right_shunt_lesions.pdf",
+  "filename": "1726651145_5_left_to_right_shunt_lesions.pdf",
+  "specialty": "Paediatric Cardiology",
+  "title_hint": "Left To Right Shunt Lesions",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-cardiology-pediatric-heart-failure",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_3_pediatric_heart_failure.pdf",
+  "filename": "1726651147_3_pediatric_heart_failure.pdf",
+  "specialty": "Paediatric Cardiology",
+  "title_hint": "Pediatric Heart Failure",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-cardiology-tachyarrhythmia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651144_6_tachyarrhythmia.pdf",
+  "filename": "1726651144_6_tachyarrhythmia.pdf",
+  "specialty": "Paediatric Cardiology",
+  "title_hint": "Tachyarrhythmia",
+  "published": "2024-09-18",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-surgery-acute-scrotum-in-children",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569369_acute_scrotum_in_children.pdf",
+  "filename": "1726569369_acute_scrotum_in_children.pdf",
+  "specialty": "Paediatric Surgery",
+  "title_hint": "Acute Scrotum In Children",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-surgery-congenital-inguinal-hernias",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_congenital_inguinal_hernias.pdf",
+  "filename": "1726569368_congenital_inguinal_hernias.pdf",
+  "specialty": "Paediatric Surgery",
+  "title_hint": "Congenital Inguinal Hernias",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-surgery-constipation",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_constipation.pdf",
+  "filename": "1726569368_constipation.pdf",
+  "specialty": "Paediatric Surgery",
+  "title_hint": "Constipation",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-surgery-empyema-thoracis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_empyema_thoracis.pdf",
+  "filename": "1726569368_empyema_thoracis.pdf",
+  "specialty": "Paediatric Surgery",
+  "title_hint": "Empyema Thoracis",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "paediatric-surgery-undescended-testis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569367_undescended_testis.pdf",
+  "filename": "1726569367_undescended_testis.pdf",
+  "specialty": "Paediatric Surgery",
+  "title_hint": "Undescended Testis",
+  "published": "2024-09-17",
+  "generic_title": false
+ },
+ {
+  "id": "paediatrics-acute-encephalitis-syndrome",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf",
+  "filename": "1725959608_paediatrics_acute_encephalitis_syndrome.pdf",
+  "specialty": "Paediatrics",
+  "title_hint": "Acute Encephalitis Syndrome",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "paediatrics-dengue-fever",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf",
+  "filename": "1725952338_paediatrics_dengue_fever.pdf",
+  "specialty": "Paediatrics",
+  "title_hint": "Dengue Fever",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "paediatrics-diarrhea",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf",
+  "filename": "1725952338_paediatrics_diarrhea.pdf",
+  "specialty": "Paediatrics",
+  "title_hint": "Diarrhea",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "paediatrics-fever-in-children",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf",
+  "filename": "1725952338_paediatrics_fever_in_children.pdf",
+  "specialty": "Paediatrics",
+  "title_hint": "Fever In Children",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "paediatrics-sepsis-and-septic-shock-in-children",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf",
+  "filename": "1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf",
+  "specialty": "Paediatrics",
+  "title_hint": "Sepsis And Septic Shock In Children",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "paediatrics-severe-acute-malnutrition",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf",
+  "filename": "1725952337_paediatrics_severe_acute_malnutrition.pdf",
+  "specialty": "Paediatrics",
+  "title_hint": "Severe Acute Malnutrition",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "paediatrics-severe-pneumonia",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf",
+  "filename": "1725952336_paediatrics_severe_pneumonia.pdf",
+  "specialty": "Paediatrics",
+  "title_hint": "Severe Pneumonia",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-alcohol-use-disorders",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf",
+  "filename": "1725952335_psychiatry_alcohol_use_disorders.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Alcohol Use Disorders",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-anxiety-disorder",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf",
+  "filename": "1725952333_psychiatry_anxiety_disorder.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Anxiety Disorder",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-child-behavioral-disorder",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf",
+  "filename": "1725952332_psychiatry_child_behavioral_disorder.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Child Behavioral Disorder",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-childhood-emotional-disorders",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_childhood_emotional_disorders.pdf",
+  "filename": "1725952332_psychiatry_childhood_emotional_disorders.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Childhood Emotional Disorders",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-depression",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_depression.pdf",
+  "filename": "1725952332_psychiatry_depression.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Depression",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-developmental-problems",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_developmental_problems.pdf",
+  "filename": "1725952333_psychiatry_developmental_problems.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Developmental Problems",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-psychosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952331_psychiatry_psychosis.pdf",
+  "filename": "1725952331_psychiatry_psychosis.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Psychosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "psychiatry-somatoform-disorder",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952330_psychiatry_somatoform_disorder.pdf",
+  "filename": "1725952330_psychiatry_somatoform_disorder.pdf",
+  "specialty": "Psychiatry",
+  "title_hint": "Somatoform Disorder",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "pulmonology-acute-respiratory-infections",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf",
+  "filename": "1725963734_pulmonology_acute_respiratory_infections.pdf",
+  "specialty": "Pulmonology",
+  "title_hint": "Acute Respiratory Infections",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "pulmonology-asthma",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf",
+  "filename": "1725952329_pulmonology_asthma.pdf",
+  "specialty": "Pulmonology",
+  "title_hint": "Asthma",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "pulmonology-chronic-obstructive-pulmonary-disease",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf",
+  "filename": "1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf",
+  "specialty": "Pulmonology",
+  "title_hint": "Chronic Obstructive Pulmonary Disease",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "pulmonology-respiratory-failure",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf",
+  "filename": "1725952328_pulmonology_respiratory_failure.pdf",
+  "specialty": "Pulmonology",
+  "title_hint": "Respiratory Failure",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-adult-abdominal-tb",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf",
+  "filename": "1725964690_1_adult_abdominal_tb_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Adult Abdominal Tb",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-adult-lymphadenopathy",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf",
+  "filename": "1725964690_2_adult_lymphadenopathy_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Adult Lymphadenopathy",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-adult-tuberculous-meningitis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf",
+  "filename": "1725964688_6_adult_tbm_21032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Adult Tuberculous Meningitis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-antitubercular-therapy-induced-hepatitis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_3_antitubercular_therapy_hepatitis_18032022.pdf",
+  "filename": "1725964686_3_antitubercular_therapy_hepatitis_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Antitubercular Therapy Induced Hepatitis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-female-genital-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_8_fgtm_15032022.pdf",
+  "filename": "1725964688_8_fgtm_15032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Female Genital Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-genitourinary-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_9_genitourinary_tuberculosis_16032022.pdf",
+  "filename": "1725964688_9_genitourinary_tuberculosis_16032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Genitourinary Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-intraocular-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964687_10_intraocular_tuberculosis_15032022.pdf",
+  "filename": "1725964687_10_intraocular_tuberculosis_15032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Intraocular Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-microbiological-diagnosis-of-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964685_1_microbiological_18032022.pdf",
+  "filename": "1725964685_1_microbiological_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Microbiological Diagnosis of Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-musculoskeletal-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf",
+  "filename": "1725964689_3_eptb-musculoskeletal_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Musculoskeletal Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-ntep-treatment-regimens",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf",
+  "filename": "1725964686_2_ntep_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "NTEP Treatment Regimens",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-paediatric-abdominal-tb",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_1_paediatric_abdominal_tb.pdf",
+  "filename": "1725964684_1_paediatric_abdominal_tb.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Paediatric Abdominal Tb",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-paediatric-intrathoracic-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_2_paediatric_intrathoracis_tb.pdf",
+  "filename": "1725964684_2_paediatric_intrathoracis_tb.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Paediatric Intrathoracic Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-paediatric-lymph-node-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964682_3_paediatric_ln_tb.pdf",
+  "filename": "1725964682_3_paediatric_ln_tb.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Paediatric Lymph Node Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-paediatric-osteoarticular-tb",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964681_4_paediatric_osteoarticular_tb.pdf",
+  "filename": "1725964681_4_paediatric_osteoarticular_tb.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Paediatric Osteoarticular Tb",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-paediatric-tubercular-meningitis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf",
+  "filename": "1725964680_5_paediatric_tubercular_meningitis.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Paediatric Tubercular Meningitis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-pericardial-tb",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_4_pericardial_tb_15032022.pdf",
+  "filename": "1725964689_4_pericardial_tb_15032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Pericardial Tb",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-pleural-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_5_plural_tb_18032022.pdf",
+  "filename": "1725964689_5_plural_tb_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Pleural Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-pulmonary-and-extrapulmonary-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131854_icmr_stw_ptb_eptb.pdf",
+  "filename": "1733131854_icmr_stw_ptb_eptb.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Pulmonary and Extrapulmonary Tuberculosis",
+  "published": "2024-12-02",
+  "generic_title": false
+ },
+ {
+  "id": "tuberculosis-skin-tuberculosis",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_7_skin_tuberculosis_18032022.pdf",
+  "filename": "1725964688_7_skin_tuberculosis_18032022.pdf",
+  "specialty": "Tuberculosis",
+  "title_hint": "Skin Tuberculosis",
+  "published": "2024-09-10",
+  "generic_title": false
+ },
+ {
+  "id": "urology-acute-urinary-retention-in-men",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800257_acuteurinaryretentioninmen3.pdf",
+  "filename": "1768800257_acuteurinaryretentioninmen3.pdf",
+  "specialty": "Urology",
+  "title_hint": "Acute Urinary Retention in Men",
+  "published": "2026-01-19",
+  "generic_title": false
+ },
+ {
+  "id": "urology-gross-haematuria",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_grosshaematuria-2.pdf",
+  "filename": "1768800256_grosshaematuria-2.pdf",
+  "specialty": "Urology",
+  "title_hint": "Gross Haematuria",
+  "published": "2026-01-19",
+  "generic_title": false
+ },
+ {
+  "id": "urology-male-infertility",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1765885318_maleinfertility2.pdf",
+  "filename": "1765885318_maleinfertility2.pdf",
+  "specialty": "Urology",
+  "title_hint": "Male Infertility",
+  "published": "2025-12-16",
+  "generic_title": false
+ },
+ {
+  "id": "urology-renal-and-ureteric-stones",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf",
+  "filename": "1768800256_renalanduretericstones3.pdf",
+  "specialty": "Urology",
+  "title_hint": "Renal and Ureteric Stones",
+  "published": "2026-01-19",
+  "generic_title": false
+ },
+ {
+  "id": "urology-scrotal-swelling",
+  "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf",
+  "filename": "1768800255_scrotalswelling3.pdf",
+  "specialty": "Urology",
+  "title_hint": "Scrotal Swelling",
+  "published": "2026-01-19",
+  "generic_title": false
+ }
+]
