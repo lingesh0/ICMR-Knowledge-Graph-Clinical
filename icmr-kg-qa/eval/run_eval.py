@@ -9,6 +9,7 @@ Metrics
 
   python eval/run_eval.py --set fixture      # offline, against data/fixtures (CI)
   python eval/run_eval.py --set routing      # against the full ICMR corpus build
+  python eval/run_eval.py --set abstention   # out-of-scope questions, full corpus build
 """
 from __future__ import annotations
 
@@ -47,12 +48,12 @@ def run(path: Path, use_llm: bool) -> dict:
     ans = [r for r in rows if r["answer_ok"] is not None]
     rep = {
         "n": len(rows),
-        "hit@1": round(sum(r["rank"] == 1 for r in pos) / max(1, len(pos)), 3),
-        "hit@3": round(sum(bool(r["rank"]) and r["rank"] <= 3 for r in pos) / max(1, len(pos)), 3),
-        "mrr": round(sum(1 / r["rank"] for r in pos if r["rank"]) / max(1, len(pos)), 3),
+        "hit@1": round(sum(r["rank"] == 1 for r in pos) / max(1, len(pos)), 3) if pos else None,
+        "hit@3": round(sum(bool(r["rank"]) and r["rank"] <= 3 for r in pos) / max(1, len(pos)), 3) if pos else None,
+        "mrr": round(sum(1 / r["rank"] for r in pos if r["rank"]) / max(1, len(pos)), 3) if pos else None,
         "abstain_correct": f"{sum(r['abstained'] for r in neg)}/{len(neg)}",
         "answer_contains_fact": round(sum(r["answer_ok"] for r in ans) / max(1, len(ans)), 3) if ans else None,
-        "grounded_rate": round(sum(bool(r["grounded"]) for r in pos) / max(1, len(pos)), 3),
+        "grounded_rate": round(sum(bool(r["grounded"]) for r in pos) / max(1, len(pos)), 3) if pos else None,
         "latency_ms_p50": round(statistics.median(lat), 1),
         "latency_ms_p95": round(sorted(lat)[int(0.95 * (len(lat) - 1))], 1),
         "failures": [r for r in rows if (r["expected"] and r["rank"] != 1) or (not r["expected"] and not r["abstained"])
@@ -63,10 +64,10 @@ def run(path: Path, use_llm: bool) -> dict:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--set", choices=["fixture", "routing"], default="fixture")
+    ap.add_argument("--set", choices=["fixture", "routing", "abstention"], default="fixture")
     ap.add_argument("--llm", action="store_true")
     a = ap.parse_args()
-    path = ROOT / "eval" / ("fixture_questions.jsonl" if a.set == "fixture" else "routing_questions.jsonl")
+    path = ROOT / "eval" / f"{a.set}_questions.jsonl"
     rep = run(path, a.llm)
     out = ROOT / "eval" / f"results_{a.set}.json"
     out.write_text(json.dumps(rep, indent=1), encoding="utf-8")
