@@ -2,8 +2,8 @@
 
 ## 1. Problem framing
 
-ICMR / DHR publish **~160 Standard Treatment Workflows (STWs)** across 25 specialties
-(stw.icmr.org.in). Each STW is a dense 1–3 page flowchart PDF with a fixed shape:
+ICMR / DHR publish **about 160 Standard Treatment Workflows (STWs)** across 25 specialties
+(listing on icmr.gov.in). Each STW is a dense 1–3 page flowchart PDF with a fixed shape:
 
 * condition title + **ICD-10 code**
 * boxes per **level of care**: Community/ASHA → PHC (Medical Officer) → CHC/FRU → District Hospital → Tertiary
@@ -15,8 +15,8 @@ The task has three hard requirements:
 
 | Requirement | How this design meets it |
 |---|---|
-| Use official ICMR STWs | Seed catalog of all 161 individual STW PDFs from icmr.gov.in, plus live re-discovery; bundles and volumes de-duplicated; every node traces back to `SourceDocument` (URL, sha256, publish date) |
-| > 14,000 nodes | STW-derived layer (atomic statements, dose regimens, entities, sections), est. 15–25k on the full corpus, **plus** the WHO ICD-10 ontology layer (12,542 nodes) that the STW conditions are linked into. `stwkg stats --min-nodes 14000` enforces it in CI / the ingest job |
+| Use official ICMR STWs | Seed catalog of 160 individual STW PDFs from icmr.gov.in, plus live re-discovery; bundles and volumes de-duplicated; every node traces back to `SourceDocument` (URL, sha256, publish date) |
+| > 14,000 nodes | STW-derived layer (atomic statements, dose regimens, entities, sections): 15,118 nodes on the full corpus, **plus** the WHO ICD-10 ontology layer (12,542 codes) that the STW conditions are linked into. `stwkg stats --min-nodes 14000` enforces it in the ingest job |
 | Fetch the *correct* guideline for the question | Dedicated **guideline router** (stage 1) fusing alias, lexical, knowledge-graph and ontology signals, with explainable reasons and abstention, *before* any evidence is retrieved |
 
 The key insight: in clinical Q&A the most dangerous failure is **answering from the wrong
@@ -101,17 +101,15 @@ instructions. A statement is a whole recommendation, carries its care level and 
 gives precise citations ("District Hospital › AED table › Levetiracetam row"). Chunking would mix
 PHC and tertiary instructions in one context window, which is how wrong-level answers happen.
 
-**Node-count estimate (full corpus)** — the real Epilepsy STW yields about 80 statements, 10 sections,
-around 25 dose regimens and around 60 entity mentions, so about 130 unique nodes after cross-STW entity
-sharing. 161 STWs × ~100–150 gives **~15–25k STW-derived nodes**. Adding 12.5k ICD-10 nodes gives
-**~28–38k total**. The ingest job fails if the count is under 14,000 (`stats --min-nodes 14000`), and
-`graph_stats.json` reports `stw_derived_nodes` and `ontology_nodes` separately for transparency.
+**Measured node count (full corpus)**: 27,693 nodes, of which 15,118 come from the STWs and 12,575 are
+ICD10Code nodes. Raw output: [graph_stats.json](../../docs/results/graph_stats.json). The ingest job fails
+if the count is under 14,000 (`stats --min-nodes 14000`).
 
 ## 4. Ingestion pipeline
 
 | Stage | Module | Details |
 |---|---|---|
-| Catalog | `ingest/catalog.py` | 161 seed STWs grouped by specialty (Dec 2026 snapshot of the ICMR listing) + `discover()` re-scrapes the listing for new or updated PDFs. Excludes `*_all.pdf`, volume compilations and manuals (duplicates). Title overrides for concatenated filenames. Newest upload wins on id collision (STW revisions). |
+| Catalog | `ingest/catalog.py` | 160 seed STWs grouped by specialty (Dec 2026 snapshot of the ICMR listing) + `discover()` re-scrapes the listing for new or updated PDFs. Excludes `*_all.pdf`, volume compilations (including the 32-page TB compilation) and manuals (duplicates). Title overrides for concatenated filenames. Newest upload wins on id collision (STW revisions). |
 | Download | `ingest/download.py` | async httpx, concurrency 4, retries with backoff, `%PDF` magic check, sha256 manifest → idempotent re-runs. |
 | Parse | `parse/pdf_parser.py` | PyMuPDF `get_text("dict")`: headings from font size / bold / upper-case ratio; bullets (•, ●, ·, o, ➢ …); `find_tables()` for drug tables, **interleaved in reading order** so a table keeps its section context; text inside table boxes de-duplicated by overlap ratio; boilerplate disclaimer removed; OCR (Tesseract) for scanned pages with < 40 chars of text. Output: a tiny markdown dialect (`##`, `-`, `|`). |
 | Structure | `parse/structurer.py` | Care level is **sticky** (everything under "PRIMARY HEALTH CENTRE" stays PHC until the next care-level heading). Care-level phrases are stripped before section typing ("First *Referral* Unit" is a place, not a referral section). Inline labels (`**Laboratory investigations:** CBC, LFT`) become typed statements. Table header rows label the cells of later rows (`Drug: …; Dose: …; Adverse effects: …`). Wrapped lines are merged. ICD-10 codes extracted. |
@@ -137,12 +135,13 @@ Four signals, each normalised to 0–1 and combined with weights, then populatio
 |---|---|---|
 | **alias** (0.45) | condition name, title, curated lay synonyms, ICD code; fuzzy for typos; ICD-10 subtree terms as weaker aliases | "high BP" → Hypertension; "G40.3" / "petit mal" → Epilepsy |
 | **lexical** (0.30) | BM25 over each guideline's profile (title ×3 + all statements + ICD terms), **calibrated** against the query's IDF mass so weak absolute matches can't dominate | long free-text questions |
-| **graph** (0.25) | question entities → `Condition-[PRESENTS_WITH/TREATED_WITH/DIAGNOSED_BY]->entity`, IDF-weighted so specific findings count more than "fever" | "child, fever, bleeding gums, falling platelets" → Dengue (no disease named) |
+| **graph** (0.25) | question entities → `Condition-[PRESENTS_WITH/TREATED_WITH/DIAGNOSED_BY]->entity`, IDF-weighted so specific findings count more than "fever" | "child, fever, bleeding gums, falling platelets" → Dengue (no disease named; works on fixtures, fails on the full corpus, see README limitations) |
 | dense (0.15, optional) | embedding similarity (bge-small) of best statement | paraphrases |
 
 Priors: child/neonate in question ×1.25 for paediatric/neonatal STWs (×0.9 others); pregnancy ×1.2 for OBG.
 Secondary guidelines are kept only if ≥ 60 % of the winner's score (multi-condition questions).
-If the top score < `min_route_confidence` the system **abstains** instead of guessing.
+If the top score < `min_route_confidence` the system abstains. On the full corpus this threshold is too
+low: it abstained on 1 of 10 out-of-scope questions.
 Every routed guideline returns human-readable `reasons` (e.g. `KG: condition linked to drug 'oxytocin'`).
 
 ### 5.3 Stage 2: Evidence retriever
@@ -159,6 +158,8 @@ typed list from the graph (a red-flag list must never be truncated by top-k).
 * **Verifier**: rejects answers with unknown citations or any number+unit (`mg`, `mcg`, `ml`, `IU`,
   `mmHg`, `%` …) that does not occur in the cited statements, which catches hallucinated or
   converted doses.
+  Limit: the number is matched as a substring of the cited text, so "50" passes against "250mg", and
+  route and frequency are not checked.
 * **Fallback**: on rejection, LLM error or no key, it returns a deterministic **extractive answer**
   built from verbatim STW statements grouped by STW → section → care level. The system never emits
   an unsourced clinical statement. Every response carries a decision-support disclaimer.
@@ -168,7 +169,7 @@ typed list from the graph (a red-flag list must never be truncated by top-k).
 | Concern | Approach |
 |---|---|
 | Freshness | Nightly job: `catalog --live` → `download` (sha256 diff) → rebuild only changed STWs (ids are deterministic, MERGE upserts). `published` date on every guideline; newest revision wins. |
-| Serving | FastAPI (stateless, 2+ workers) with in-memory retrieval index rebuilt from the graph at start-up (~2 s at 10k statements); Neo4j is the source of truth and serves traversal and Cypher analytics. Load test: **29.7k nodes / 72k rels / 9.6k statements → retrieval p50 3.3 ms, p95 5.6 ms** on 2 CPU cores (`scripts/scale_test.py`). LLM latency dominates (~0.5–2 s on Groq). |
+| Serving | FastAPI (stateless, 2+ workers) with in-memory retrieval index rebuilt from the graph at start-up (2.84 s at 11,843 statements); Neo4j is the source of truth and serves traversal and Cypher analytics. Real corpus: **27,693 nodes / 52,566 rels / 11,843 statements → retrieval p50 2.7 ms, p95 4.0 ms** (`eval/run_eval.py`). LLM latency dominates (~0.5–2 s on Groq). |
 | Scale-out | The index is read-only → horizontal API replicas. If the corpus grows 10×: move statement search to Neo4j vector + full-text indexes or OpenSearch; keep the router in memory (it is per-guideline, small). |
 | Safety | Two-stage routing with abstention; care-level and population-aware evidence; verbatim-dose verifier; extractive fallback; disclaimer; no patient data stored (questions are logged without identifiers, configurable). |
 | Observability | Structured logs per request (routed ids, mode, grounded flag, latency); `X-Response-Time-ms` header; `/health` shows index size and LLM status; parse report (`parse_report.json`) flags STWs with few statements or OCR pages for manual QA. |
