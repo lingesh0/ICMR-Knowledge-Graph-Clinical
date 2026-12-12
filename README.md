@@ -151,11 +151,13 @@ The Neo4j path was not exercised for the results above.
 
 ## Screenshots
 
-| Ask a question | Answer with citations |
-|---|---|
-| ![Ask screen](docs/screenshots/ask.png) | ![Answer with citations](docs/screenshots/answer-citations.png) |
+**Ask a question** (the sidebar shows the live graph counts)
 
-![Neo4j graph view](docs/screenshots/neo4j-graph.png)
+![Ask screen](docs/screenshots/ask.png)
+
+**Answer with citations**, routed guideline, source PDF link and evidence table
+
+![Answer with citations](docs/screenshots/answer-citations.png)
 
 ---
 
@@ -210,19 +212,19 @@ icmr-kg-qa/
 docs/          results/ (raw outputs) · screenshots/
 ```
 
-## 5-minute demo script
-1. `stats` → node and relationship counts by label.
-2. Ask **"Uterotonic drugs for bleeding after delivery"**: routed to Postpartum Haemorrhage, with cited
-   oxytocin, misoprostol and carboprost doses.
-3. Ask **"petit mal management"**: routed through the ICD-10 synonym to Epilepsy.
-4. Ask **"dose of levetiracetam in status epilepticus"**: cited dose rows; the test suite shows the
-   verifier rejecting a stub LLM's hallucinated 60 mg/kg
-   ([test_pipeline.py](icmr-kg-qa/tests/test_pipeline.py)).
-5. Show a failure: **"A 6 year old has fever, bleeding gums and falling platelets — what to do at PHC?"**
-   routes to *Fever in Children* rather than *Dengue*, because the generic word "fever" dominates.
-6. Neo4j browser: run the symptom → guideline Cypher above.
+## Try it
 
-Output of the five questions from the original script: [demo_questions.txt](docs/results/demo_questions.txt)
+After building the graph, these show the main behaviours (`python -m stwkg.cli ask "..."` or the UI):
+
+| Question | What happens |
+|---|---|
+| Uterotonic drugs for bleeding after delivery | Routes to Postpartum Haemorrhage and cites oxytocin, misoprostol and carboprost doses |
+| petit mal management | Routes to Epilepsy through the ICD-10 synonym |
+| dose of levetiracetam in status epilepticus | Cites the dose rows from the Epilepsy STW |
+| A 6 year old has fever, bleeding gums and falling platelets, what to do at PHC? | **Known miss:** routes to *Fever in Children* instead of *Dengue* |
+| how to repair a car gearbox | **Known miss:** should abstain but answers from an unrelated guideline |
+
+Full output, including these cases: [demo_questions.txt](docs/results/demo_questions.txt)
 
 ## Known limitations
 
